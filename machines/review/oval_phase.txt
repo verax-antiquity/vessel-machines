@@ -1,0 +1,195 @@
+Review test 5: is the oval's direction steady up each vessel? Pivot wobble (or any cause fixed to the work
+holding) predicts one direction at all heights; handwork turning the jar between sessions predicts drift.
+Per height (body 10-90%): median-filter over angle, fit off-centre + oval, keep oval size and direction.
+Steadiness R = |mean of exp(2i*direction)| weighted by oval size (1 = one direction, ~0 = random).
+Also R for the lower and upper halves separately, and the difference in direction between them.
+group          scan                    oval um  R all  R low  R high low-high deg
+ArcSci-ref     RV1-s1                      185   0.84   0.81    0.88            8
+ArcSci-ref     RV1-s2                      187   0.84   0.81    0.88            7
+ArcSci-ref     RV2-s1                     2034   0.94   0.94    0.99           13
+ArcSci-ref     RV2-s2                     2080   0.96   0.99    0.96            9
+ArcSci-ref     RV3-s1                    16457   1.00   1.00    1.00            1
+Handmade       MR-A1                       473   0.91   0.59    1.00            9
+Handmade       MR-A2                       525   0.45   0.99    0.75           80
+Handmade       MR-E1                       102   0.80   0.88    0.79           11
+Handmade       MR-E1-spray                 232   0.64   0.81    0.67           27
+Handmade       MR-E10                      221   0.16   0.82    0.87           82
+Handmade       MR-E11                      333   0.47   0.98    0.96           62
+Handmade       MR-E11-first                324   0.80   0.99    0.89           36
+Handmade       MR-E12                      586   0.82   0.97    0.85           25
+Handmade       MR-E12-first                374   0.89   0.85    0.97           15
+Handmade       MR-E13                      974   0.82   0.82    0.92           19
+Handmade       MR-E13-first                359   0.90   0.99    0.88           21
+Handmade       MR-E14                      431   0.95   0.97    0.98           12
+Handmade       MR-E14-12                   603   0.99   1.00    1.00            5
+Handmade       MR-E14-6                    813   0.99   1.00    0.99            8
+Handmade       MR-E15                      409   0.97   0.99    0.96            7
+Handmade       MR-E15-first                869   0.71   0.57    0.88           16
+Handmade       MR-E16                      887   0.95   0.96    1.00           16
+Handmade       MR-E16-first                780   0.99   1.00    1.00            5
+Handmade       MR-E17                      302   0.77   0.88    0.66           18
+Handmade       MR-E18                      121   0.68   0.70    0.88           35
+Handmade       MR-E19                      318   0.94   1.00    0.95           16
+Handmade       MR-E2                       210   0.47   0.47    0.54           25
+Handmade       MR-E3                       773   0.99   0.98    1.00            0
+Handmade       MR-E4                       231   0.54   0.84    0.64           47
+Handmade       MR-E5                       605   0.95   0.96    0.94            5
+Handmade       MR-E6                       582   0.89   0.99    0.94           24
+Handmade       MR-E7                       209   0.96   0.97    0.99           12
+Handmade       MR-E8                       504   1.00   1.00    0.99            2
+Handmade       MR-E9                       341   0.49   0.58    0.99           50
+Handmade       MR-M17                      262   0.16   0.80    0.92           79
+Handmade       MR-M21                      146   0.87   0.62    0.97            1
+Handmade       MR-M28                      413   1.00   1.00    1.00            1
+Handmade       MR-M28-first                469   1.00   1.00    1.00            0
+Handmade       MR-O1                       179   0.85   0.87    0.84            4
+Handmade       MR-O2                      2063   0.97   0.97    0.97            5
+Handmade       MR-O3                     16224   1.00   1.00    1.00            1
+Machined       MR-M1                        71   0.80   0.99    0.71           33
+Machined       MR-M1-no-spray               54   0.73   0.57    0.96           41
+Machined       MR-M1-no-spray-1             56   0.74   0.96    0.60           39
+Machined       MR-M1-no-spray-2             53   0.73   0.52    0.96           41
+Machined       MR-M10                      172   0.99   1.00    1.00            5
+Machined       MR-M11                      161   1.00   1.00    1.00            0
+Machined       MR-M12                      315   0.96   0.97    0.99           11
+Machined       MR-M14                      104   0.93   0.93    0.94            1
+Machined       MR-M15                      208   1.00   1.00    0.99            0
+Machined       MR-M16                      408   0.98   0.99    0.99            9
+Machined       MR-M18                       14   0.80   0.92    0.94           31
+Machined       MR-M19                      233   1.00   1.00    1.00            2
+Machined       MR-M2                        40   0.59   0.83    0.83           48
+Machined       MR-M2-no-spray               36   0.58   0.72    0.79           42
+Machined       MR-M2-no-spray-1             42   0.16   0.86    0.86           84
+Machined       MR-M2-no-spray-2             39   0.52   0.44    0.74           20
+Machined       MR-M2-optical                27   0.49   0.59    0.69           41
+Machined       MR-M20                       61   0.72   0.72    0.85           23
+Machined       MR-M23                 35612657   0.89   0.97    0.84            0
+Machined       MR-M23-base               90687   1.00   1.00    1.00            1
+Machined       MR-M24                       80   0.85   0.90    0.83            7
+Machined       MR-M25                       75   0.95   0.92    0.99            6
+Machined       MR-M26                       52   0.98   0.99    0.97            3
+Machined       MR-M26-2                     52   0.98   0.99    0.97            3
+Machined       MR-M27                       22   0.30   0.76    0.87           71
+Machined       MR-M29                      177   0.97   0.97    1.00           10
+Machined       MR-M3                      6048   1.00   1.00    1.00            0
+Machined       MR-M30                      175   0.92   0.93    1.00           21
+Machined       MR-M31                      135   0.35   0.78    0.84           72
+Machined       MR-M32                       14   0.86   0.78    0.99           31
+Machined       MR-M33                       15   0.98   0.98    0.99            5
+Machined       MR-M34                       13   0.83   0.69    0.97            0
+Machined       MR-M35                       46   0.80   0.85    0.70           11
+Machined       MR-M4                        57   0.96   0.94    0.97            4
+Machined       MR-M5                      2334   1.00   1.00    1.00            1
+Machined       MR-M6                        52   0.72   0.98    0.73           31
+Machined       MR-M7                        14   0.37   0.61    0.88           86
+Machined       MR-M8                        44   0.99   0.98    0.99            1
+Machined       MR-M8-1                      76   0.99   0.99    1.00            0
+Machined       MR-M8-first                  63   0.98   0.99    0.97            6
+Machined       MR-M9                        26   0.91   1.00    0.66            6
+Manchester     MAN-1028                  10281   0.37   0.62    1.00           61
+Manchester     MAN-11078                 10465   1.00   0.99    1.00            1
+Manchester     MAN-11337                 10210   1.00   1.00    1.00            0
+Manchester     MAN-1626                  19682   0.45   0.81    0.05           79
+Manchester     MAN-2436                   6770   0.15   0.34    1.00           85
+Manchester     MAN-2700                    566   0.96   0.99    0.98           12
+Manchester     MAN-2788                 114275   1.00   1.00    1.00            4
+Manchester     MAN-2801                  54570   1.00   1.00    1.00            0
+Manchester     MAN-2823                   2939   0.91   1.00    0.60            6
+Manchester     MAN-3083                   4157   0.96   0.92    1.00           10
+Manchester     MAN-4523                  28265   1.00   1.00    1.00            3
+Manchester     MAN-6775                 287261   0.82   0.69    1.00            1
+Manchester     MAN-7254                   1796   1.00   1.00    1.00            4
+Manchester     MAN-9514                    514   0.81   0.86    0.94           25
+Manchester-forgery MAN-11087                   124   0.94   0.90    0.96            2
+MaximusEnergy  ME2                         326   0.94   0.98    0.94           12
+MaximusEnergy  ME4                        1254   1.00   1.00    1.00            2
+MaximusEnergy  ME5                         857   0.98   0.97    0.98            4
+MaximusEnergy  ME7                         384   0.98   0.99    0.99            8
+MaximusEnergy  ME8                         429   0.80   1.00    0.78           30
+Petrie         UC14996-hi-pub              149   0.97   0.99    0.96            3
+Petrie         UC14996-lo-pub              239   0.64   0.99    0.78           43
+Petrie         UC15581-l30B               2346   0.69   0.48    0.97           12
+Petrie         UC15581-loB                2171   0.52   0.20    0.98           42
+Petrie         UC15585-l30B               1087   0.36   0.49    0.96           56
+Petrie         UC15585-lo-30deg          36695   1.00   1.00    1.00            1
+Petrie         UC15585-lo-pub            17524   0.99   1.00    0.97            5
+Petrie         UC15585-loB                1168   0.28   0.05    0.99           86
+Petrie         UC15603-hi-pub              243   0.78   0.91    0.72            5
+Petrie         UC15603-lo-pub              251   0.72   0.87    0.76           28
+Petrie         UC15604-hi-pub              263   0.34   0.82    0.95           68
+Petrie         UC15604-lo-pub              218   0.34   0.91    0.86           73
+Petrie         UC15606-hi-pub              273   0.94   0.98    0.95           13
+Petrie         UC15606-lo-pub              245   0.95   1.00    0.90            6
+Petrie         UC15607-hi-30deg-pub       1184   1.00   1.00    1.00            1
+Petrie         UC15607-lo-30deg           1279   1.00   1.00    1.00            2
+Petrie         UC15607-lo-30deg-pub       1360   1.00   1.00    1.00            2
+Petrie         UC15626-hi-pub              720   0.93   0.99    0.96           19
+Petrie         UC15626-lo-30deg            707   0.89   0.80    1.00           19
+Petrie         UC15626-lo-pub              824   0.92   0.83    1.00           15
+Petrie         UC15626-lo-pubF             824   0.92   1.00    0.83           15
+Petrie         UC15629-hi                  397   0.96   0.99    0.98           13
+Petrie         UC15655-lo                  864   0.80   0.93    0.73           12
+Petrie         UC15658-lo                  480   0.59   0.95    0.95           70
+Petrie         UC15682                     285   0.53   0.79    0.98           55
+Petrie         UC15719-lo                  756   0.98   0.99    0.99            5
+Petrie         UC18648                     424   0.95   0.97    0.93            3
+Petrie         UC19201                     468   0.89   0.97    0.96           24
+Petrie         UC26282                     137   0.92   0.67    1.00            4
+Petrie         UC41211                    1604   1.00   1.00    0.99            0
+Petrie         UC41211B                   1484   0.85   0.98    0.62            4
+Petrie         UC41381                     240   1.00   1.00    1.00            3
+Petrie         UC4354-hi-pub               268   0.51   0.78    0.97           56
+Petrie         UC4354-lo                   258   0.61   0.58    0.96           44
+Petrie         UC4354-lo-pub               247   0.66   0.59    0.95           36
+Petrie         UC4356-hi                  2182   0.98   0.98    1.00            7
+Petrie         UC4356-hi-pub              2059   0.97   0.97    1.00           10
+Petrie         UC4356-lo-30deg-pub        2198   0.98   0.98    1.00            8
+Petrie         UC4649-lo                 15657   1.00   1.00    1.00            4
+Petrie         UC4978-lo                   998   0.89   1.00    0.56            3
+Petrie         UC5408A-hi-pub             1304   0.99   1.00    0.99            1
+Petrie         UC5408A-lo                 1384   1.00   1.00    0.99            1
+Petrie         UC5408A-lo-pub             1356   0.99   1.00    0.99            0
+Petrie         UC5607-lo                   715   0.94   0.99    0.85            1
+Petrie         UC6192-lo                   443   0.99   0.98    1.00            5
+Petrie         UC6226-lo                  1232   0.99   1.00    0.98            1
+Petrie         UC6347                      632   0.99   1.00    1.00            4
+Petrie         UC7707                      404   0.84   0.84    0.96           24
+Petrie         UC7708                      218   0.42   0.94    0.77           67
+Replica        MR-R1                        58   0.63   0.89    0.62           21
+Replica        MR-R2                        30   0.66   0.84    0.77           76
+Replica        MR-R3                      5638   0.98   1.00    0.95            2
+Replica        MR-R4                     15210   1.00   1.00    1.00            2
+Replica        MR-R5                        23   0.43   0.51    0.47           33
+Replica        MR-R6                        19   0.98   0.56    0.99           14
+UnchartedX     Vase                         22   0.07   0.31    0.63           81
+UnchartedX     Vase-1                       79   0.78   0.88    0.72           12
+UnchartedX     Vase-2                      892   0.99   1.00    0.98            4
+UnchartedX     Vase-2B                    2640   0.22   0.82    0.50           88
+UnchartedX     Vase-3                     1219   0.92   1.00    0.84            1
+UnchartedX     Vase-3B                      29   1.00   0.41    1.00           15
+UnchartedX     Vase-5                       28   0.81   0.92    0.93           29
+UnchartedX     vase-5-WM                    27   0.81   0.89    0.92           26
+other          MASK-UC15606-hi-pub           5   0.58   0.23    0.74            5
+other          MASK-UC15658-lo              10   0.41   0.65    0.37           63
+other          MASK-UC6347                   5   0.42   0.52    0.30            0
+other          SYN-UC14996-lo                6   0.38   0.20    0.53            2
+other          SYN-UC15603-lo                6   0.40   0.67    0.21           54
+other          SYN-UC15606-lo                6   0.71   0.86    0.26            6
+other          SYN-UC15658-lo                6   0.15   0.39    0.51           72
+other          SYN-UC19201                  26   0.13   0.08    0.29           69
+other          SYN-UC4356-hi                 5   0.67   0.44    0.80           27
+other          SYN-UC6347                    6   0.48   0.59    0.48           24
+other          SYN-Vase                      7   0.33   0.23    0.47            3
+other          SYN-Vase-5                    2   0.29   0.23    0.34            7
+
+Group medians:
+ArcSci-ref     n=  5  oval  2034 um  R all 0.94  low 0.94  high 0.96  low-high   8 deg
+Handmade       n= 36  oval   411 um  R all 0.89  low 0.97  high 0.95  low-high  15 deg
+Machined       n= 41  oval    57 um  R all 0.91  low 0.96  high 0.97  low-high   9 deg
+Manchester     n= 14  oval 10245 um  R all 0.96  low 0.99  high 1.00  low-high   5 deg
+Manchester-forgery n=  1  oval   124 um  R all 0.94  low 0.90  high 0.96  low-high   2 deg
+MaximusEnergy  n=  5  oval   429 um  R all 0.98  low 0.99  high 0.98  low-high   8 deg
+Petrie         n= 49  oval   720 um  R all 0.93  low 0.98  high 0.97  low-high   8 deg
+Replica        n=  6  oval    44 um  R all 0.82  low 0.86  high 0.86  low-high  17 deg
+UnchartedX     n=  8  oval    54 um  R all 0.81  low 0.89  high 0.88  low-high  21 deg
+other          n= 12  oval     6 um  R all 0.40  low 0.42  high 0.42  low-high  16 deg

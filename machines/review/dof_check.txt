@@ -1,0 +1,16 @@
+Vase: outline 136 mm long
+  spline, 20 free numbers: rms   435 max  1854 um | held-out bands rms   877 max  3287 um
+  spline, 30 free numbers: rms   386 max  1853 um | held-out bands rms  3699 max 23869 um
+  spline, 40 free numbers: rms   145 max   616 um | held-out bands rms  2794 max 19221 um
+  spline, 60 free numbers: rms    68 max   329 um | held-out bands rms 11275 max 87258 um
+Vase-5: outline 163 mm long
+  spline, 20 free numbers: rms   313 max  1865 um | held-out bands rms   542 max  1630 um
+  spline, 30 free numbers: rms   223 max  1744 um | held-out bands rms   437 max  1528 um
+  spline, 40 free numbers: rms   149 max   786 um | held-out bands rms   262 max   899 um
+  spline, 60 free numbers: rms    81 max   513 um | held-out bands rms   196 max   866 um
+
+Machine settings (from the fit files): P4 discs 8 x 5 = 40 numbers; P6b arc knobs 8-10 arms x 3 = 24-30;
+P5 batten: 2 numbers per peg (about 12-16 pegs = 24-32). Those machines reach 12-31 um rms on Vase-5;
+an evenly knotted cubic spline with the same 24-40 numbers reaches only 145-390 um. So the machine fits
+are not just "enough free numbers": arcs placed where the outline changes do far better than even
+smooth curves. The hold-out bands show that no method predicts unseen parts of a lip or foot.

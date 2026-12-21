@@ -1,0 +1,60 @@
+Review test 2: can the disc and arc-knob settings be found by hand from a drawing, with no fitting?
+Drawing: the outline drawn at 4x; radii read with a ruler to +-0.2 mm on the drawing (+-0.05 mm on the jar).
+DISCS, hand rule: discs every h mm of height, each a raised-cosine step over 2h (they overlap by half).
+  Each disc's whole throw is spread over 2h and the discs overlap by half, so the rises add up correctly if
+  throw = rise of the outline over one spacing h, read off the drawing centred on that disc. No arithmetic
+  beyond reading two radii and taking the difference; the base radius is set to the drawing at the foot.
+  Optional trial cut: cut, measure the jar radius at each node, and correct each disc by the same rule
+  applied to the error (one round).
+ARC KNOBS, compass rule: split the outline into n equal lengths; for each piece pick three points
+  (ends and middle) off the drawing and find the circle through them with two perpendicular bisectors
+  (classic compass construction); pivot = centre, arm = radius. Tool follows each arc over its piece.
+Scored against the scan outline: rms and max nearest distance, um. Compared with the computer fits.
+
+Vase (computer fits: cams cos_8 24 um (below lip); arc knobs 68 um)
+  discs by hand rule, every 3 mm (38 discs)               : rms    391  max    665 um
+  discs by hand rule, every 3 mm (38 discs) + 1 trial cut : rms    152  max    390 um
+  discs by hand rule, every 5 mm (24 discs)               : rms    310  max    648 um
+  discs by hand rule, every 5 mm (24 discs) + 1 trial cut : rms    172  max    437 um
+  discs by hand rule, every 8 mm (15 discs)               : rms    462  max    800 um
+  discs by hand rule, every 8 mm (15 discs) + 1 trial cut : rms    142  max    626 um
+  arc knobs by compass,  8 equal pieces: rms    121  max    606 um   (perfect reading: 111)
+  arc knobs by compass, 10 equal pieces: rms     83  max    387 um   (perfect reading: 70)
+  arc knobs by compass, 14 equal pieces: rms     62  max    359 um   (perfect reading: 43)
+  arc knobs by compass, 20 equal pieces: rms     60  max    418 um   (perfect reading: 40)
+
+Vase-2 (computer fits: discs (over-top) see over_top_fit_Vase-2.txt; arc knobs 48)
+  discs by hand rule, every 3 mm (28 discs)               : rms   3300  max   5393 um
+  discs by hand rule, every 3 mm (28 discs) + 1 trial cut : rms   1767  max   3056 um
+  discs by hand rule, every 5 mm (17 discs)               : rms   4873  max   7187 um
+  discs by hand rule, every 5 mm (17 discs) + 1 trial cut : rms   2716  max   5604 um
+  discs by hand rule, every 8 mm (11 discs)               : rms   6931  max  10487 um
+  discs by hand rule, every 8 mm (11 discs) + 1 trial cut : rms   4247  max   9687 um
+  arc knobs by compass,  8 equal pieces: rms    507  max   2310 um   (perfect reading: 506)
+  arc knobs by compass, 10 equal pieces: rms    289  max   1268 um   (perfect reading: 287)
+  arc knobs by compass, 14 equal pieces: rms    153  max    810 um   (perfect reading: 149)
+  arc knobs by compass, 20 equal pieces: rms    101  max    464 um   (perfect reading: 93)
+
+Vase-3 (computer fits: arc knobs 58)
+  discs by hand rule, every 3 mm (26 discs)               : rms   2666  max   4218 um
+  discs by hand rule, every 3 mm (26 discs) + 1 trial cut : rms   1427  max   2770 um
+  discs by hand rule, every 5 mm (16 discs)               : rms   4175  max   6495 um
+  discs by hand rule, every 5 mm (16 discs) + 1 trial cut : rms   2297  max   4434 um
+  discs by hand rule, every 8 mm (11 discs)               : rms   6245  max   9994 um
+  discs by hand rule, every 8 mm (11 discs) + 1 trial cut : rms   3627  max   7789 um
+  arc knobs by compass,  8 equal pieces: rms    368  max   2103 um   (perfect reading: 362)
+  arc knobs by compass, 10 equal pieces: rms    322  max   1538 um   (perfect reading: 320)
+  arc knobs by compass, 14 equal pieces: rms    146  max    853 um   (perfect reading: 142)
+  arc knobs by compass, 20 equal pieces: rms    100  max    607 um   (perfect reading: 90)
+
+Vase-5 (computer fits: discs 12 um (12 discs); arc knobs 24)
+  discs by hand rule, every 3 mm (43 discs)               : rms    793  max   1166 um
+  discs by hand rule, every 3 mm (43 discs) + 1 trial cut : rms    269  max    618 um
+  discs by hand rule, every 5 mm (26 discs)               : rms   1097  max   1461 um
+  discs by hand rule, every 5 mm (26 discs) + 1 trial cut : rms    476  max   1134 um
+  discs by hand rule, every 8 mm (17 discs)               : rms   1489  max   1811 um
+  discs by hand rule, every 8 mm (17 discs) + 1 trial cut : rms    776  max   1925 um
+  arc knobs by compass,  8 equal pieces: rms    189  max    847 um   (perfect reading: 181)
+  arc knobs by compass, 10 equal pieces: rms    155  max    754 um   (perfect reading: 154)
+  arc knobs by compass, 14 equal pieces: rms    100  max    524 um   (perfect reading: 92)
+  arc knobs by compass, 20 equal pieces: rms     59  max    266 um   (perfect reading: 40)
