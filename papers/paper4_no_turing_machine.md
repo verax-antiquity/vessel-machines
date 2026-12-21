@@ -6,17 +6,17 @@
 
 
 ## Abstract
-- The most precise Egyptian-style stone vases in public scans (the "UnchartedX" set, privately held, of unrecorded find history) are round to 11–38 µm and have smooth outlines. It is often argued that only computer-controlled machining could produce them.
+- The most precise Egyptian-style stone vases in public scans (the "UnchartedX" set, privately held, of unrecorded find history) have ovals of 11–38 µm, and two of them (PV001 and Vase-5) have smooth outlines; Vase-2 and Vase-3 are rough round the circumference (section 5.7), so the clean evidence rests on two vessels. It is often argued that only computer-controlled machining could produce them.
 - We ask a narrower question: could a machine with **no digital or programmable computer** reach the measured precision? Analogue mechanical computation is allowed, and is central: pivots, index stops, templates, pantographs (multiplication), cam discs (addition of cosine steps) and a sprung strip (an analogue spline). We make no claim about who made the vases, or when, and nothing here is evidence for or against their age or authenticity.
 - **Roundness.** A simulated ladder of five machines shows that a worn-in stone pivot, a 360-stop index plate, a guided slide and a rotary lap reach the UnchartedX numbers: oval 26 µm, out-of-round 37 µm, profile 15 µm. In the simulation the oval that remains is the pivot's own wobble copied into the work, which fits Vase-5, whose oval keeps one direction up the body, but not PV001, whose oval turns about 80° (section 5.8).
-- **Outline.** Eight ways of storing the outline are fitted to the real scans, from a carved template to an automatic peg-board of cam discs. A thin strip sprung through pegs on a drawing, with 2–5 carved corner blocks for the tight bends and a 4:1 pantograph, gets all five UnchartedX outlines to 20–40 µm rms (max 120–190 µm, at the strip and block joins; a hand lap brings Vase-5 from 29 to 20 µm rms but cannot fill the worst hollow), with settings read straight off a drawing; among the machines that reach this level it is the only one that needs no computer at any stage, given a drawing made by hand (templates and the pantograph tracer also need none, but carry the template's own error). Automatic cam-disc machines reach 12–24 µm on four of the vases (not PV001), but with settings we found by computer fitting (section 6). A machine set by plain number knobs (8–10 arms on fixed pivots, 3 knobs each) reaches 24–68 µm with computer-fitted settings (41–77 µm with realistic setting errors: each pivot and arm set to ±0.1 mm sd on the 4:1 board, ±0.025 mm on the jar), but only 60–150 µm when set by compass from a drawing (section 5.8).
+- **Outline.** Eight ways of storing the outline are fitted to the real scans, from a carved template to an automatic peg-board of cam discs. A thin strip sprung through pegs on a drawing, with 2–5 carved corner blocks for the tight bends and a 4:1 pantograph, gets all five UnchartedX outlines to 20–40 µm rms (it matches on rms, not on worst point: max 120–190 µm at the strip and block joins, which the scans do not show; a hand lap brings Vase-5 from 29 to 20–28 µm rms but cannot fill the worst, a 150–180 µm hollow), with settings read straight off a drawing; among the machines that reach this level it is the only one that needs no computer at any stage, given a drawing made by hand (templates, radius bars and the pantograph tracer also need none, but carry the template's error or were scored on PV001 only). It relies on a 4:1 pantograph, which is a 17th-century AD device; without it the strip would have to be impractically thin, so this computer-free route uses a later analogy, not an attested Egyptian tool. Automatic cam-disc machines reach 12–24 µm on Vase-2, -3 and -5 and 38 µm on Vase-1 (not PV001), but with settings we found by computer fitting (section 6). A machine set by plain number knobs (8–10 arms on fixed pivots, 3 knobs each) reaches 24–68 µm with computer-fitted settings (41–77 µm with realistic setting errors: each pivot and arm set to ±0.1 mm sd on the 4:1 board, ±0.025 mm on the jar), but only 60–150 µm when 14–20 arms are set by compass from a drawing; the arms sit on a 4:1 board (section 5.8).
 - Handles are left out of the machine claim: the scans show they were finished separately.
 - So in simulation the measured rms roundness and outline can be reached without a stored-program digital controller (a Turing-complete computer). In simulation it can be achieved with stiffness, wear-in, many small steps, a fine abrasive, and special-purpose analogue mechanisms of a kind known from the Antikythera mechanism to Kelvin's tide predictor. This is one possible route, not the route, and it is a simulation result still to be tested physically.
 
 ## 1. Question and scope
 The question started from a public disagreement (about 2023) with Mark Qvist, whose analysis argued that the vases embody geometric design that even modern CNC would struggle to replicate. Our counter-argument was that analogue machines — from Kelvin's tide predictor (1872) to the Michelson–Stratton harmonic analyser (1898) — compute curves mechanically, and that mechanical precision comes from how parts are made and worn in, not from computation.
 
-This paper tests that counter-argument quantitatively. It is a feasibility study: every machine is simulated against the measured scans, and every machine uses components we judge historically plausible: hand-made parts, abrasive and patience. Some (a 360-hole plate, 5 µm abrasive, a 0.3 mm strip) still need to be demonstrated. We do not argue that any of these machines existed.
+This paper tests that counter-argument quantitatively. It is a feasibility study: every machine is simulated against the measured scans, and every machine uses components that could be made with hand tools (section 5.8 separates those known from antiquity from later analogies): hand-made parts, abrasive and patience. Some (a 360-hole plate, 5 µm abrasive, a 0.3 mm strip) still need to be demonstrated. We do not argue that any of these machines existed.
 
 **What counts as computation here.** Several of the machines compute: a pantograph multiplies, cam discs add, a batten solves for the least-bending curve through its pegs. That is allowed. The line we draw is at a **stored-program, Turing-complete digital controller**. A cam or peg machine is "programmable" in the everyday sense, and that is allowed: it is a special-purpose analogue mechanism. (Any finite machine can be simulated by a Turing machine; our claim is only that none is needed in the shaping loop.) We also track a second, easily hidden kind: computation needed to *set up* a machine. Where our settings came from computer fitting, we say so, and section 6 discusses how they could be found without one.
 
@@ -31,7 +31,8 @@ What any method must reach, from papers 1–3:
 | Feature | UnchartedX set | Source |
 |---|---|---|
 | Oval (2 per turn) | 11–38 µm, median 14 | paper 1; modref/compare.txt |
-| Out-of-round, higher lobes | at or below scanner level | machine/lobes*.txt |
+| Out-of-round: peak-to-peak radius after centring, includes the oval and scan noise | PV001 51, Vase-5 61, Vase-1 146 µm (Vase-2, -3: 0.8–1.3 mm, rough) | machines/review/oor_target.txt |
+| Higher lobes (oval also removed) | PV001 48, Vase-5 52 µm, mostly scan noise | same |
 | Bore centred on outside | 0.02–0.16 mm | paper 3 |
 | Outline | smooth; no flank dips | papers 2, 3 |
 | Design ratios | none beat chance (π, φ, simple fractions) | ratios/findings_ratios.md |
@@ -55,7 +56,7 @@ The last two rows matter. Below about 10 µm the scans cannot tell machines apar
 **Ranking rule** (for the ladder in section 5). Machines that use up no parts rank higher; then less work for about the same error; then less thought to set up, as a tie-break. The rule is a judgement, so every score is given in its own column for readers to re-rank.
 
 ## 4. Roundness: the first ladder
-From `docs/machines/DESIGNS.md` and `machines.txt`:
+From `docs/machines/DESIGNS.md` and `machines.txt`. Out-of-round is the same measure as in section 2: peak-to-peak radius after removing the centre offset, so it includes the oval. M4's 37 µm is inside the cleanest scans' 51–61 µm, which include scan noise; M5's 20–31 µm is finer than the scans can check.
 
 | | M1 | M2 | M3 | M4 | M5 |
 |---|---|---|---|---|---|
@@ -66,7 +67,7 @@ From `docs/machines/DESIGNS.md` and `machines.txt`:
 | Oval (µm) | 392 | 149 | 33 | **26** | 8–24 |
 | Out-of-round (µm) | 930 | 378 | 129 | **37** | 20–31 |
 | Profile (µm) | 61 | 29 | 15 | **15** | 4 |
-| Matches | rough Petrie | **Petrie** | between | **UnchartedX** | below scanner limits |
+| Matches | rough Petrie | **Petrie** | between | **UnchartedX** | finer than the cleanest scans |
 
 What each step adds:
 - **More stops** shrink the facets: 150 stops leave 11 µm on a 50 mm radius, 360 leave 2 µm. A 360-hole plate can be stepped out with dividers and corrected by trial (not constructed exactly), and index error up to 0.2° barely matters (section 5.8).
@@ -102,7 +103,7 @@ Any of these can sit on the M4 base and be followed by the lap. Ordered low to h
 | Settings came from | drawing | drawing | computer fit | drawing | drawing | computer fit | knob numbers (fitted here) | computer fit |
 | Analogue computation in the machine | copying | ×¼ | arc chaining | least-bending curve | arcs | arc chaining | arcs from fixed pivots | sum of cosine steps |
 | Work while cutting | none | none | 9 re-hooks | none | 19 resets | none | none (height stops) | none |
-| Outline fit | template | template ÷ 4 | 8 µm (PV001) | **20–40 µm, all 5** | 12 µm (PV001) | 8 µm (PV001) | 24–68 µm; 41–77 with 0.1 mm errors; 60–150 set by compass | 12–24 µm (4 vases) |
+| Outline fit | template | template ÷ 4 | 8 µm (PV001) | **20–40 µm, all 5** | 12 µm (PV001) | 8 µm (PV001) | 24–68 µm; 41–77 with 0.1 mm errors; 60–150 set by compass | 12–24 µm (3 vases), 38 (Vase-1) |
 | Weak point | bar wobble | pin play | radius only shrinks per hook-up | strip/block joins | hand settings | unproven | tight arcs at neck/lip | hard to programme |
 
 ![Fig. 5](fig4/fig2_batten.png)
@@ -283,8 +284,8 @@ The handles are not part of the machine claim. Handle dips, rounded edges and un
 ### 8.1 What the results show, and what they do not
 The claim is about whether such a machine is sufficient: a simulation shows the vessels' measured precision is within reach of special-purpose analogue mechanisms built from parts of ancient type. It is not a claim that this is how they were made. Three separate results support it:
 1. The roundness ladder reaches the UnchartedX figures with a worn-in pivot, an index plate and a lap (section 4).
-2. Several ways of storing an outline (batten, cam discs, arc knobs) reproduce the measured outlines to within 12-40 µm rms, below the scanner's useful floor for outline shape (paper 1).
-3. A full error chain from settings to stone, with backlash, frame give, tool wear, follower stick-slip, heat drift and polishing, still gives round-the-jar bumps of 0.025-0.029 mm. That matches PV001 (0.03 mm), provided tool wear is held to about 50 µm per job (section 5.4a).
+2. Several ways of storing an outline (batten, cam discs, arc knobs) reproduce the measured outlines to within 12-40 µm rms, above the scanner floor (6–15 µm) but within capture repeatability (10–30 µm), so differences of a few µm between machines are not significant.
+3. A full error chain from settings to stone, with backlash, frame give, tool wear, follower stick-slip, heat drift and polishing, still gives round-the-jar bumps of 0.025-0.029 mm. That matches PV001 (0.03 mm), with an assumed tool wear of 50 µm per job; the result holds up to about 60–100 µm (section 5.8).
 
 None of this shows who made the vessels, when, or with what. The work also asks what the vessels themselves indicate about method (section 5.7). The clean scans have the ripple of a smooth continuous generator, about 3 µm. They show neither the faceting of handwork nor the regular stepover of 1970s-80s CNC. Polishing could remove either signature, so the test favours no method strongly.
 
@@ -314,14 +315,17 @@ The fair test is to derive settings by one of these routes from a drawing alone,
 |---|---|
 | No physical rig | Build the batten and pantograph with a lap. Cut plaster, then soft stone, and scan the result. |
 | Settings fitted by computer | Derive settings from a drawing by a section 6 route and re-score. |
-| Overfitting | Count the settings. Fit four vases and predict the fifth. |
+| Overfitting | Count the settings. Count the settings and compare with an equal-size spline (done, section 5.8). Each vessel needs its own settings, so predicting one vessel from the others does not apply; predicting held-out bands of one outline fails for every method. |
 | Scan provenance and metrology | Use paper 1's limits. Nothing below about 10 µm is claimed. |
 | Plausibility of the parts | Make and measure a 360-hole index plate and a worn-in stone pivot. |
 | The oval need not come from pivot wobble | Alternatives: eccentric chuck, oval master, blank centring, lap kinematics, scan-axis error. Bump direction against handle position might separate them. |
 
 ### 8.6 What is missing
+- **Archaeological evidence.** We have not compared the machines with the record of Egyptian stone-vessel making: workshop debris, unfinished vessels, drill cores, tool marks and the order of work (Stocks 2003). Each machine would leave its own traces: index-stop facets under the polish (a regular 1° pattern round the jar), a constant tool radius at every corner, or vertical tool tracks of one fixed width. None of these has been looked for in excavated material. Until it is, the machines are shown to be possible, not to match how Egyptian vessels are known to have been made.
+- **Provenance of the target.** The UnchartedX scans were downloaded under terms that allowed research use; the vessels are privately held, cannot be examined independently, and their find history is not recorded. The set is the most precise subset scanned so far, not a sample.
+- **Statistics.** Five vessels, two of them clean. No confidence intervals are given on the fits; machine-to-machine differences below the 10–30 µm capture repeatability should not be read as rankings.
 - **Roundness ladder:** trued and charged laps (coarse then fine), steady rests, and internal laps or hones for the bore. A continuous-rotation lathe would remove facets, but it conflicts with the vertical-working assumption we started from.
-- **Outline ladder:** a copying lathe with a 1:1 master (Blanchard, 1818), an ellipsograph, a radius-turning arm, and exact-arc linkages (Peaucellier). For arbitrary arc chains none of these looks likely to beat the batten, and the four-bar linkage tested worst of all.
+- **Outline ladder:** a copying lathe with a 1:1 master (Blanchard, patented 1820), an ellipsograph, a radius-turning arm, and exact-arc linkages (Peaucellier). For arbitrary arc chains none of these looks likely to beat the batten, and the four-bar linkage tested worse than every outline machine except the steered trolley.
 - **Ranking:** the ladder order weights consumables, then work, then thought. The scores are given so readers can re-weight them.
 - **Handles:** left out, because the scans show they were finished separately (section 7).
 - **Vase-2 and Vase-3:** rough round the circumference at every height (0.5-0.7 mm), so they are left out of the fingerprint reading. It is not known whether the vessels or the scans are at fault.
@@ -352,6 +356,8 @@ All machine scripts and results: [vessel-machines](https://github.com/verax-anti
 **Precision and analogue computation**
 - Moore, W. R. (1970). *Foundations of Mechanical Accuracy*. Moore Special Tool Company.
 - Evans, C. (1989). *Precision Engineering: An Evolutionary View*. Cranfield Press.
+- Amsler, J. (1856). Über die mechanische Bestimmung des Flächeninhaltes, der statischen Momente und der Trägheitsmomente ebener Figuren. *Vierteljahrsschrift der Naturforschenden Gesellschaft in Schaffhausen*.
+- Thomson, J. (1876). An integrating machine having a new kinematic principle. *Proceedings of the Royal Society of London* 24, 262–265.
 - Thomson, W. (1881). The tide gauge, tidal harmonic analyser, and tide predicter. *Minutes of Proceedings of the Institution of Civil Engineers* 65, 2–25.
 - Michelson, A. A. & Stratton, S. W. (1898). A new harmonic analyzer. *American Journal of Science* 5, 1–13.
 - Freeth, T. et al. (2006). Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism. *Nature* 444, 587–591.
