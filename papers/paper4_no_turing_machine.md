@@ -104,7 +104,7 @@ Any of these can sit on the M4 base and be followed by the lap. Ordered low to h
 
 *Fig. 4. P6b arc knobs: 8–10 arms on fixed pivots, each set by three number knobs (pivot across, pivot up, arm length). Height stops hand the tool from arm to arm.*
 
-Drawings of all machines are in `machines/designs/`; animations are alongside each machine's findings.
+Figs. 2–4 are simplified from the full drawings (`machines/designs/simplify.py`); full drawings of all machines are in `machines/designs/`; animations are alongside each machine's findings.
 
 ### 5.3 The batten with corner blocks
 The batten is the boat-builder's and draughtsman's tool: a thin strip held against pegs takes the smoothest curve through them. Pegs placed on a 4× drawing of the outline, about every 4 mm, are enough. Tight bends at neck, lip and foot (radii 0.5–1 mm) are beyond any strip that can be made, so carved corner blocks — single arcs — take them, and the strip runs onto each block tangentially.
