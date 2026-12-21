@@ -1,0 +1,1 @@
+Vase-3r 8 arms, hand-over 2.2 mm | board sd 0 mm: 64/488 | board sd 0.05 mm: 67/484 | board sd 0.1 mm: 73/485 | board sd 0.2 mm: 93/490

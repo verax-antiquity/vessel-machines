@@ -1,0 +1,3 @@
+Over-the-top discs, height = board travel (no Z discs).
+ 8 discs (6 make round trips): rms   24.8 um, max    85 um, lip max    72 um
+12 discs (12 make round trips): rms   15.1 um, max    86 um, lip max    62 um
