@@ -4,7 +4,6 @@
 
 *Draft, December 2026. Part 4; builds on papers 1–3 ([1](https://doi.org/10.5281/zenodo.25420447), [2](https://doi.org/10.5281/zenodo.25420455), [3](https://doi.org/10.5281/zenodo.25420458)).*
 
-> **Draft status.** Section text is first-pass. Numbers come from the files named in each section; items marked **TODO** still need a check or a figure.
 
 ## Abstract
 - The most precise Egyptian-style stone vases in public scans (the "UnchartedX" set, privately held, of unrecorded find history) are round to 11–38 µm and have smooth outlines. It is often argued that only computer-controlled machining could produce them.
@@ -232,7 +231,7 @@ Scores and method: `analog/fingerprint_masked.py`.
 *Fig. 10. Method fingerprints. Synthetic controls on the PV001 shape (grey), clean UnchartedX scans with the lip and base cropped (blue), and the medians of the scan groups (dark). The shaded band marks the period strength that noise alone gives.*
 
 ## 6. Setting the machines without a computer
-The batten, radius bars and templates take their settings straight from a drawing. The cam-disc, wrapping-band and rolling-bar machines do not: we found their settings by least-squares fitting on a computer. An ancient maker would need another way. Options to develop (**TODO**):
+The batten, radius bars and templates take their settings straight from a drawing. The cam-disc, wrapping-band and rolling-bar machines do not: we found their settings by least-squares fitting on a computer. An ancient maker would need another way. Possible routes, none yet tried in practice (see section 8.3):
 - **Two machines, as with tides.** Kelvin's tide work used one machine to *analyse* records into components (the harmonic analyser, an integrator) and another to *predict* (the tide predictor, a summing machine). Here an analysing device would trace a master drawing and output disc settings, and the disc machine would then cut the jar.
 - **Windowed moment analyser (suggested by review).** A stylus follows the master drawing; over each window a planimeter or disc-and-wheel integrator (Amsler 1854; Thomson 1876) reads the area, first moment and second moment of the change in radius. Those give each disc's throw, start and width directly. A harmonic analyser on its own would give the wrong parameters, because the discs are local steps, not sine waves.
 - **Arc-first, then a table.** Find arc centres and radii on the drawing by compass (the outlines are arc chains), then pick disc settings for each arc from a pre-made table or set of standard cams.
