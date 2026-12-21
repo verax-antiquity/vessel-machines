@@ -2,3 +2,9 @@ Vase-2: body 289 heights; normal distance rms 228 um, max 1030 um (shift dz 4.54
 Vase-3: body 275 heights; normal distance rms 205 um, max 869 um (shift dz 3.14 mm, dr -55 um)
 Vase-2 body, batten Rmin 15: re-framed outline 15/61 um (2 blocks); old frame 11/41 um (2 blocks)
 Vase-3 body, batten Rmin 15: re-framed outline 22/98 um (8 blocks); old frame 19/54 um (13 blocks)
+
+Why Vase-3 was "9 um" (paper 1) and 60 um here: 9 um is the median 2-per-turn AMPLITUDE (damage masked,
+docs/damage/damage.py precision) on the bowl set-up's tilt-searched frame (grid "Vase-3B", same scan, axis
+tilted about 2 deg). The same measure on the scan-frame axis gives 25 um; oval_phase reports peak-to-peak after a
+median filter (about twice the amplitude): 29 um on the tilted frame, 60 um on the scan frame. So: half the gap is
+amplitude vs peak-to-peak, half is the axis. The tilted frame is the rounder one and is used from now on.

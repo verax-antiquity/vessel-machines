@@ -1,7 +1,7 @@
 Vase    out-of-round p-p    51 um   higher lobes p-p    48 um
 Vase-1  out-of-round p-p   146 um   higher lobes p-p   113 um
 Vase-2  out-of-round p-p   105 um   higher lobes p-p    91 um
-Vase-3  out-of-round p-p   197 um   higher lobes p-p   187 um
+Vase-3  out-of-round p-p   111 um   higher lobes p-p   104 um
 Vase-5  out-of-round p-p    61 um   higher lobes p-p    52 um
 SYN-Vase out-of-round p-p    42 um   higher lobes p-p    41 um
 SYN-Vase-5 out-of-round p-p    17 um   higher lobes p-p    17 um

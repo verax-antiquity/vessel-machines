@@ -28,7 +28,7 @@ The same scores were run on synthetic controls built on the PV001 shape.
   Their ripple is the same as the modern CNC median (3.5 µm). Handmade scans are about 10 µm and Petrie scans about 8 µm.
 - The high UnchartedX median (20 µm) comes from three scans:
   - Vase-1: raised ribs.
-  - Vase-2B and Vase-3B: poor second captures, with a step score of 0.74 to 0.85.
+  - Vase-2B and Vase-3B: bowl set-up runs of the same scans (not second captures; Vase-2B a failed axis), with a step score of 0.74 to 0.85.
   - Vase-2 and Vase-3 (20-28 µm) still include handle and lip detail. They should be rechecked with those parts masked.
 - None of the groups shows step-like curvature. Medians are 0.31 to 0.39 and sit between the smooth control and the 1 mm G01 control.
 - There is no strong regular period in PV001 (17) or in Vase-5-WM (18). The CNC scallop and 2 mm G01 controls score more than 100.
