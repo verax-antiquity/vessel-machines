@@ -289,7 +289,7 @@ When realistic losses are included, the limit is set by tool wear at the cutter,
 The next step is a physical rig.
 
 ## Data and code
-All scripts and results: [stone-vessel-metrology](https://github.com/verax-antiquity/stone-vessel-metrology) (**TODO:** copy paper-4 code over and cite the release DOI).
+All machine scripts and results: [vessel-machines](https://github.com/verax-antiquity/vessel-machines) (**TODO:** cite its release DOI). The measurements it builds on: [stone-vessel-metrology](https://github.com/verax-antiquity/stone-vessel-metrology), [doi:10.5281/zenodo.25421296](https://doi.org/10.5281/zenodo.25421296).
 
 ## References
 
@@ -323,4 +323,5 @@ All scripts and results: [stone-vessel-metrology](https://github.com/verax-antiq
 - "UnchartedX" vase scans (PV001/Vase, Vase-1, -2, -3, -5): made public through UnchartedX (Ben van Kerkwyk), https://www.youtube.com/@UnchartedX; scanned by the Artifact Foundation. Offered open for research use when downloaded; not redistributed.
 
 **Code**
-- Tyrie, C. J. (2026). *stone-vessel-metrology*. Verax Antiquity. https://github.com/verax-antiquity/stone-vessel-metrology (MIT licence). Figures: `papers/fig4/make_figs.py`.
+- Tyrie, C. J. (2026). *vessel-machines*. Verax Antiquity. https://github.com/verax-antiquity/vessel-machines (MIT licence). Figures: `papers/fig4/make_figs.py`.
+- Tyrie, C. J. (2026). *stone-vessel-metrology*. Verax Antiquity. https://doi.org/10.5281/zenodo.25421296 (MIT licence).
