@@ -8,3 +8,9 @@ authors:
     affiliation: Verax Antiquity
 license: MIT
 repository-code: "https://github.com/verax-antiquity/vessel-machines"
+doi: 10.5281/zenodo.25481208
+version: 1.0.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25481209
+    description: Release v1.0.0

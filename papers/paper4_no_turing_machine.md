@@ -354,7 +354,7 @@ When realistic losses are included, the limit is set by tool wear at the cutter,
 The next step is a physical rig.
 
 ## Data and code
-All machine scripts and results: [vessel-machines](https://github.com/verax-antiquity/vessel-machines) (**TODO:** cite its release DOI). The measurements it builds on: [stone-vessel-metrology](https://github.com/verax-antiquity/stone-vessel-metrology), [doi:10.5281/zenodo.25421296](https://doi.org/10.5281/zenodo.25421296).
+All machine scripts and results: [vessel-machines](https://github.com/verax-antiquity/vessel-machines) , release v1.0.0, [doi:10.5281/zenodo.25481209](https://doi.org/10.5281/zenodo.25481209) (all versions: [10.5281/zenodo.25481208](https://doi.org/10.5281/zenodo.25481208)). The measurements it builds on: [stone-vessel-metrology](https://github.com/verax-antiquity/stone-vessel-metrology), [doi:10.5281/zenodo.25421296](https://doi.org/10.5281/zenodo.25421296).
 
 ## References
 
