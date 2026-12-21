@@ -40,6 +40,10 @@ What any method must reach, from papers 1–3:
 
 The last two rows matter. Below about 10 µm the scans cannot tell machines apart. And because no special ratios were found, a machine does not need to "know" π or φ: it only needs to copy a smooth curve.
 
+![Fig. 1](fig4/fig0_target.png)
+
+*Fig. 1. The target: PV001's outline, and its oval (2-lobe roundness error) along the body, with the median oval drawn exaggerated. Each height is median-filtered over angle and fitted with an off-centre plus oval.*
+
 ## 3. Methods
 **Data.** Outlines (radius against height, the oval removed) of PV001 ("Vase"), Vase-1, Vase-2, Vase-3 and Vase-5, from paper 3's pipeline (`wholeprofile/`). Petrie UC5408A is used as a contrast for the roundness ladder.
 
@@ -70,13 +74,21 @@ What each step adds:
 - **The rotary lap** takes the work to UnchartedX level (out-of-round 129 → 37 µm). Its limit is grit size, not machine precision.
 - **The remaining oval is the pivot's wobble copied into the work** (30 µm in → 26 µm out; 10 µm in → 8 µm out). This accounts for the small, clean ovals in the UnchartedX set without any extra mechanism.
 
-![Fig. 1](fig4/fig1_roundness_ladder.png)
+![Fig. 2](fig4/fig1_roundness_ladder.png)
 
-*Fig. 1. Roundness ladder (simulated): oval and out-of-round at each step. The band shows the UnchartedX oval range (11–38 µm, paper 3); the dashed line shows the Petrie median oval (285 µm).*
+*Fig. 2. Roundness ladder (simulated): oval and out-of-round at each step. The band shows the UnchartedX oval range (11–38 µm, paper 3); the dashed line shows the Petrie median oval (285 µm).*
+
+![Fig. 3](fig4/fig1b_wobble_oval.png)
+
+*Fig. 3. Pivot wobble becomes the jar's oval. Simulated M4 (index plate, guided slide, 20 µm lap) with the pivot's 2-per-turn wobble varied; bars show the range over 3 runs. Below about 10 µm, other errors set a floor of about 7 µm.*
 
 ## 5. Outline: the second ladder
 ### 5.1 What shape are the outlines?
 A chain of smoothly joined circular arcs fits every outline to 5–20 µm with about 15 settings. A sum of sine waves (harmonic-synthesiser style) leaves 40–240 µm (`analog/findings_profiles.md`). This holds for modern, Petrie and UnchartedX vessels alike, so it describes smooth outlines in general, not one method. It does mean that machines which build curves from arcs, or follow a bent strip, suit the task, and wave-summing machines do not.
+
+![Fig. 4](fig4/fig5b_arcs_vs_waves.png)
+
+*Fig. 4. Fit error against number of settings for five vessels (PV001, Vase-1, Vase-5, ME2, ME4): a chain of smoothly joined arcs against a sum of cosine waves.*
 
 ### 5.2 The machines
 Any of these can sit on the M4 base and be followed by the lap. Ordered low to high by the ranking rule.
@@ -92,19 +104,23 @@ Any of these can sit on the M4 base and be followed by the lap. Ordered low to h
 | Outline fit | template | template ÷ 4 | 8 µm (PV001) | **20–40 µm, all 5** | 12 µm (PV001) | 8 µm (PV001) | 24-68 µm; 41-77 with 0.1 mm errors | 12–24 µm (4 vases) |
 | Weak point | bar wobble | pin play | radius only shrinks per hook-up | strip/block joins | hand settings | unproven | tight arcs at neck/lip | hard to programme |
 
-![Fig. 2](fig4/fig2_batten.png)
+![Fig. 5](fig4/fig2_batten.png)
 
-*Fig. 2. P5: a batten sprung through pegs on a 4× drawing, with corner blocks for the tight bends, driving the tool through a 4:1 pantograph. The handle is finished by hand.*
+*Fig. 5. P5: a batten sprung through pegs on a 4× drawing, with corner blocks for the tight bends, driving the tool through a 4:1 pantograph. The handle is finished by hand.*
 
-![Fig. 3](fig4/fig3_peg_board.png)
+![Fig. 6](fig4/fig3_peg_board.png)
 
-*Fig. 3. P4 peg board: cam discs, each adding one raised-cosine step to the tool's reach, timed by the board as it moves with the tool's height.*
+*Fig. 6. P4 peg board: cam discs, each adding one raised-cosine step to the tool's reach, timed by the board as it moves with the tool's height.*
 
-![Fig. 4](fig4/fig4_arc_knob.png)
+![Fig. 7](fig4/fig4_arc_knob.png)
 
-*Fig. 4. P6b arc knobs: 8–10 arms on fixed pivots, each set by three number knobs (pivot across, pivot up, arm length). Height stops hand the tool from arm to arm.*
+*Fig. 7. P6b arc knobs: 8–10 arms on fixed pivots, each set by three number knobs (pivot across, pivot up, arm length). Height stops hand the tool from arm to arm.*
 
-Figs. 2–4 are simplified from the full drawings (`machines/designs/simplify.py`); full drawings of all machines are in `machines/designs/`; animations are alongside each machine's findings.
+Figs. 5–7 are simplified from the full drawings (`machines/designs/simplify.py`); full drawings of all machines are in `machines/designs/`; animations are alongside each machine's findings.
+
+![Fig. 8](fig4/fig2b_fits.png)
+
+*Fig. 8. Three machines against the Vase-5 scan (body, handles excluded). Left: outlines, which overlap at this scale. Right: machine minus scan along the height. P4 discs: 12-disc fit; P5 batten: 34 pegs and 2 blocks; P6b arc knobs: 8 arms. The shaded band is the scanner floor.*
 
 ### 5.3 The batten with corner blocks
 The batten is the boat-builder's and draughtsman's tool: a thin strip held against pegs takes the smoothest curve through them. Pegs placed on a 4× drawing of the outline, about every 4 mm, are enough. Tight bends at neck, lip and foot (radii 0.5–1 mm) are beyond any strip that can be made, so carved corner blocks — single arcs — take them, and the strip runs onto each block tangentially.
@@ -137,9 +153,9 @@ With a realistic budget (backlash 20 µm, give 20 µm per mm of cut, wear 50 µm
 
 The machine is therefore feasible only if tool wear is held to about 50 µm per job and stick-slip to about 5 µm. That means frequent sharpening, a hard tool, or light finishing passes. Backlash and frame give hardly matter.
 
-![Fig. 6](fig4/fig6_loss_chain.png)
+![Fig. 9](fig4/fig6_loss_chain.png)
 
-*Fig. 6. The full loss chain on three machines: median bumps round the jar under realistic and rough losses, against the PV001 scan (0.03 mm).*
+*Fig. 9. The full loss chain on three machines: median bumps round the jar under realistic and rough losses, against the PV001 scan (0.03 mm).*
 
 The same losses were applied to the batten and arc-knob machines (`machines/loss_chain_all.py`), together with the effects special to each:
 - for the batten, the bent strip creeping during the job;
@@ -211,9 +227,9 @@ Also left out:
 
 Scores and method: `analog/fingerprint_masked.py`.
 
-![Fig. 5](fig4/fig5_fingerprints.png)
+![Fig. 10](fig4/fig5_fingerprints.png)
 
-*Fig. 5. Method fingerprints. Synthetic controls on the PV001 shape (grey), clean UnchartedX scans with the lip and base cropped (blue), and the medians of the scan groups (dark). The shaded band marks the period strength that noise alone gives.*
+*Fig. 10. Method fingerprints. Synthetic controls on the PV001 shape (grey), clean UnchartedX scans with the lip and base cropped (blue), and the medians of the scan groups (dark). The shaded band marks the period strength that noise alone gives.*
 
 ## 6. Setting the machines without a computer
 The batten, radius bars and templates take their settings straight from a drawing. The cam-disc, wrapping-band and rolling-bar machines do not: we found their settings by least-squares fitting on a computer. An ancient maker would need another way. Options to develop (**TODO**):
