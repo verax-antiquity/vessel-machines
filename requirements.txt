@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+stone-vessel-metrology @ git+https://github.com/verax-antiquity/stone-vessel-metrology
