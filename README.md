@@ -1,5 +1,7 @@
 # vessel-machines
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25481208.svg)](https://doi.org/10.5281/zenodo.25481208)
+
 Analogue machines that could make the most precise ancient Egyptian stone vases, with no stored-program (Turing-complete) controller: designs, fits to real outlines, error simulations and a full loss chain from settings to stone.
 
 Code and results behind paper 4 by C. J. Tyrie (Verax Antiquity, ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)): **No Turing machine required** (draft, `papers/paper4_no_turing_machine.md`).
