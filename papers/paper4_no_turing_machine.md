@@ -2,7 +2,7 @@
 
 *C. J. Tyrie, Verax Antiquity. ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)*
 
-*Draft, December 2026. Part 4; builds on papers 1–3 ([1](https://doi.org/10.5281/zenodo.25420447), [2](https://doi.org/10.5281/zenodo.25420455), [3](https://doi.org/10.5281/zenodo.25420458)).*
+*Draft, December 2026. Part 4; builds on papers 1–3 ([1](https://doi.org/10.5281/zenodo.25420446), [2](https://doi.org/10.5281/zenodo.25420454), [3](https://doi.org/10.5281/zenodo.25420457)).*
 
 
 ## Abstract
@@ -359,9 +359,9 @@ All machine scripts and results: [vessel-machines](https://github.com/verax-anti
 ## References
 
 **This series**
-- Tyrie, C. J. (2026). What can public 3D scans of ancient stone vessels measure? Scanner limits, artefacts and tests. Preprint, part 1. Zenodo. https://doi.org/10.5281/zenodo.25420447
-- Tyrie, C. J. (2026). Worked vertically, not lathed: shape evidence from 3D scans of Petrie Museum predynastic stone jars. Preprint, part 2. Zenodo. https://doi.org/10.5281/zenodo.25420455
-- Tyrie, C. J. (2026). Two populations of stone vessels? Excavated Petrie jars against privately held "UnchartedX" vases. Preprint, part 3. Zenodo. https://doi.org/10.5281/zenodo.25420458
+- Tyrie, C. J. (2026). What can public 3D scans of ancient stone vessels measure? Scanner limits, artefacts and tests. Preprint, part 1. Zenodo. https://doi.org/10.5281/zenodo.25420446
+- Tyrie, C. J. (2026). Vertical working on Egyptian predynastic stone jars: shape evidence from 3D scans of the Petrie Museum collection. Preprint, part 2. Zenodo. https://doi.org/10.5281/zenodo.25420454
+- Tyrie, C. J. (2026). A shape comparison of excavated Egyptian predynastic jars (Petrie Museum) and privately held "UnchartedX" stone vases. Preprint, part 3. Zenodo. https://doi.org/10.5281/zenodo.25420457
 
 **Precision and analogue computation**
 - Moore, W. R. (1970). *Foundations of Mechanical Accuracy*. Moore Special Tool Company.
