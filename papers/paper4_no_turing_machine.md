@@ -9,9 +9,9 @@
 - The most precise Egyptian-style stone vases in public scans (the "UnchartedX" set, privately held, of unrecorded find history) are round to 11–38 µm and have smooth outlines. It is often argued that only computer-controlled machining could produce them.
 - We ask a narrower question: could a machine with **no digital or programmable computer** reach the measured precision? Analogue mechanical computation is allowed, and is central: pivots, index stops, templates, pantographs (multiplication), cam discs (addition of cosine steps) and a sprung strip (an analogue spline). We make no claim about who made the vases, or when, and nothing here is evidence for or against their age or authenticity.
 - **Roundness.** A simulated ladder of five machines shows that a worn-in stone pivot, a 360-stop index plate, a guided slide and a rotary lap reach the UnchartedX numbers: oval 26 µm, out-of-round 37 µm, profile 15 µm. In the simulation the oval that remains is the pivot's own wobble copied into the work, which fits Vase-5, whose oval keeps one direction up the body, but not PV001, whose oval turns about 80° (section 5.8).
-- **Outline.** Eight ways of storing the outline are fitted to the real scans, from a carved template to an automatic peg-board of cam discs. A thin strip sprung through pegs on a drawing, with 2–5 carved corner blocks for the tight bends and a 4:1 pantograph, gets all five UnchartedX outlines to 20–40 µm rms, with settings read straight off a drawing; it is the only outline machine we found that needs no computer at any stage. Automatic cam-disc machines reach 12–24 µm, but with settings we found by computer fitting (section 6). A machine set by plain number knobs (8–10 arms on fixed pivots, 3 knobs each) reaches 24–68 µm with computer-fitted settings (41–77 µm with realistic setting errors: each pivot and arm set to ±0.1 mm sd on the 4:1 board, ±0.025 mm on the jar), but only 60–150 µm when set by compass from a drawing (section 5.8).
+- **Outline.** Eight ways of storing the outline are fitted to the real scans, from a carved template to an automatic peg-board of cam discs. A thin strip sprung through pegs on a drawing, with 2–5 carved corner blocks for the tight bends and a 4:1 pantograph, gets all five UnchartedX outlines to 20–40 µm rms (max 120–190 µm, at the strip and block joins; a hand lap brings Vase-5 from 29 to 20 µm rms but cannot fill the worst hollow), with settings read straight off a drawing; among the machines that reach this level it is the only one that needs no computer at any stage, given a drawing made by hand (templates and the pantograph tracer also need none, but carry the template's own error). Automatic cam-disc machines reach 12–24 µm on four of the vases (not PV001), but with settings we found by computer fitting (section 6). A machine set by plain number knobs (8–10 arms on fixed pivots, 3 knobs each) reaches 24–68 µm with computer-fitted settings (41–77 µm with realistic setting errors: each pivot and arm set to ±0.1 mm sd on the 4:1 board, ±0.025 mm on the jar), but only 60–150 µm when set by compass from a drawing (section 5.8).
 - Handles are left out of the machine claim: the scans show they were finished separately.
-- So the measured precision can be reached without a stored-program digital controller (a Turing-complete computer). In simulation it can be achieved with stiffness, wear-in, many small steps, a fine abrasive, and special-purpose analogue mechanisms of a kind known from the Antikythera mechanism to Kelvin's tide predictor. This is one possible route, not the route, and it is a simulation result still to be tested physically.
+- So in simulation the measured rms roundness and outline can be reached without a stored-program digital controller (a Turing-complete computer). In simulation it can be achieved with stiffness, wear-in, many small steps, a fine abrasive, and special-purpose analogue mechanisms of a kind known from the Antikythera mechanism to Kelvin's tide predictor. This is one possible route, not the route, and it is a simulation result still to be tested physically.
 
 ## 1. Question and scope
 The question started from a public disagreement (about 2023) with Mark Qvist, whose analysis argued that the vases embody geometric design that even modern CNC would struggle to replicate. Our counter-argument was that analogue machines — from Kelvin's tide predictor (1872) to the Michelson–Stratton harmonic analyser (1898) — compute curves mechanically, and that mechanical precision comes from how parts are made and worn in, not from computation.
@@ -43,6 +43,8 @@ The last two rows matter. Below about 10 µm the scans cannot tell machines apar
 
 *Fig. 1. The target: PV001's outline, and its oval (2-lobe roundness error) along the body, with the median oval drawn exaggerated. Each height is median-filtered over angle and fitted with an off-centre plus oval.*
 
+**Uncertainty in the target.** The UnchartedX set is the most precise subset of what has been scanned, privately held and of unrecorded find history, so it is not a representative sample. Paper 1 measured the floor: reference balls read 2–8 µm oval and broad features repeat between captures to 10–30 µm. Ovals of 11–38 µm are therefore at the edge of what the scans can show; lobes and ripple below that are not used as evidence. Fit errors are reported for the outline shape, which is many millimetres high and well above the floor. Throughout, "reaches the UnchartedX numbers" means "is consistent with them given this floor". Details are in section 5.8.
+
 ## 3. Methods
 **Data.** Outlines (radius against height, the oval removed) of PV001 ("Vase"), Vase-1, Vase-2, Vase-3 and Vase-5, from paper 3's pipeline (`docs/wholeprofile/`). Petrie UC5408A is used as a contrast for the roundness ladder.
 
@@ -70,8 +72,8 @@ What each step adds:
 - **More stops** shrink the facets: 150 stops leave 11 µm on a 50 mm radius, 360 leave 2 µm. A 360-hole plate can be stepped out with dividers and corrected by trial (not constructed exactly), and index error up to 0.2° barely matters (section 5.8).
 - **A worn-in stone pivot** reduces play by being used: pivot and socket lap each other.
 - **A guided slide** stops the tool's reach varying between stops. This is the largest single gain.
-- **The rotary lap** takes the work to UnchartedX level (out-of-round 129 → 37 µm). Its limit is grit size, not machine precision.
-- **The remaining oval is the pivot's wobble copied into the work** (30 µm in → 26 µm out; 10 µm in → 8 µm out). This accounts for the small, clean ovals in the UnchartedX set without any extra mechanism.
+- **The rotary lap** takes the work to UnchartedX level (out-of-round 129 → 37 µm). In the simulation its limit is set by the lap and the grit, not by the machine; in practice lap stiffness, pressure, how the grit beds in and the stone itself also matter.
+- **The remaining oval is the pivot's wobble copied into the work** (30 µm in → 26 µm out; 10 µm in → 8 µm out). This accounts for Vase-5's oval, which keeps one direction up the body. PV001's oval turns about 80° and is not explained by a fixed pivot wobble; it lies within scan repeatability (section 5.8).
 
 ![Fig. 2](fig4/fig1_roundness_ladder.png)
 
@@ -100,7 +102,7 @@ Any of these can sit on the M4 base and be followed by the lap. Ordered low to h
 | Settings came from | drawing | drawing | computer fit | drawing | drawing | computer fit | knob numbers (fitted here) | computer fit |
 | Analogue computation in the machine | copying | ×¼ | arc chaining | least-bending curve | arcs | arc chaining | arcs from fixed pivots | sum of cosine steps |
 | Work while cutting | none | none | 9 re-hooks | none | 19 resets | none | none (height stops) | none |
-| Outline fit | template | template ÷ 4 | 8 µm (PV001) | **20–40 µm, all 5** | 12 µm (PV001) | 8 µm (PV001) | 24-68 µm; 41-77 with 0.1 mm errors | 12–24 µm (4 vases) |
+| Outline fit | template | template ÷ 4 | 8 µm (PV001) | **20–40 µm, all 5** | 12 µm (PV001) | 8 µm (PV001) | 24–68 µm; 41–77 with 0.1 mm errors; 60–150 set by compass | 12–24 µm (4 vases) |
 | Weak point | bar wobble | pin play | radius only shrinks per hook-up | strip/block joins | hand settings | unproven | tight arcs at neck/lip | hard to programme |
 
 ![Fig. 5](fig4/fig2_batten.png)
@@ -119,7 +121,7 @@ Figs. 5–7 are simplified from the full drawings (`machines/designs/simplify.py
 
 ![Fig. 8](fig4/fig2b_fits.png)
 
-*Fig. 8. Three machines against the Vase-5 scan (body, handles excluded). Left: outlines, which overlap at this scale. Right: machine minus scan along the height. P4 discs: 12-disc fit; P5 batten: 34 pegs and 2 blocks; P6b arc knobs: 8 arms. The shaded band is the scanner floor.*
+*Fig. 8. Three machines against the Vase-5 scan (body, handles excluded). Left: outlines, which overlap at this scale. Right: machine minus scan along the height. P4 discs: 12-disc fit; P5 batten: 34 pegs and 2 blocks; P6b arc knobs: 8 arms. The shaded band is the scanner floor. The batten's spike to about −180 µm at the foot is where the strip meets a corner block; it is a hollow, so a finishing lap cannot remove it (section 5.8). It is the largest single error of any machine here.*
 
 ### 5.3 The batten with corner blocks
 The batten is the boat-builder's and draughtsman's tool: a thin strip held against pegs takes the smoothest curve through them. Pegs placed on a 4× drawing of the outline, about every 4 mm, are enough. Tight bends at neck, lip and foot (radii 0.5–1 mm) are beyond any strip that can be made, so carved corner blocks — single arcs — take them, and the strip runs onto each block tangentially.
@@ -150,7 +152,7 @@ Losses that are the same on every run (backlash, most frame give, the average ef
 
 With a realistic budget (backlash 20 µm, give 20 µm per mm of cut, wear 50 µm per job, stick-slip 5 µm, heat 10 µm), the machine leaves about 13 µm of shape error that cannot be tuned out. Its bumps round the circumference are 0.028 mm, matching PV001 (0.03 mm). A rough budget gives 0.10 mm, or 0.05 mm after polishing, and does not match.
 
-The machine is therefore feasible only if tool wear is held to about 50 µm per job and stick-slip to about 5 µm. That means frequent sharpening, a hard tool, or light finishing passes. Backlash and frame give hardly matter.
+In simulation the machine stays inside the scan only if tool wear is held below about 60–100 µm per job and stick-slip below about 8 µm (the one-at-a-time sensitivity table is in section 5.8). These budgets are assumptions, not measured values for stone. That means frequent sharpening, a hard tool, or light finishing passes. Backlash and frame give hardly matter.
 
 ![Fig. 9](fig4/fig6_loss_chain.png)
 
