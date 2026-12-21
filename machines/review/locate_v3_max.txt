@@ -1,0 +1,10 @@
+Vase-3r, 8 arms: rms 64 um, max 488 um
+outline z 1.1 to 75.8 mm; arm hand-overs at path [22.0, 37.8, 63.6, 78.0, 104.9, 116.9, 117.0] mm (hand-over 2.2 mm)
+points over 150 um: 20 of 584, z 68.1 to 75.8 mm
+  err  488 um at r 32.12 z 75.81 mm, arm 6, 1.1 mm of path from a hand-over
+  err  446 um at r 32.32 z 75.76 mm, arm 6, 0.7 mm of path from a hand-over
+  err  388 um at r 27.87 z 71.75 mm, arm 6, 4.7 mm of path from a hand-over
+  err  261 um at r 27.29 z 70.56 mm, arm 6, 3.5 mm of path from a hand-over
+  err  257 um at r 28.04 z 71.86 mm, arm 8, 5.9 mm of path from a hand-over
+outline radius range near z 75.8: [32.26, 32.39, 32.51, 32.6, 32.65, 32.65, 32.61, 32.49, 32.32, 32.12]
+below z 68: rms 40 max 122; lip (z>=68): rms 162, 60 points
