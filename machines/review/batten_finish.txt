@@ -1,0 +1,6 @@
+Vase-5 batten, body only: as cut rms   29  max  180 um
+  lap  2 mm long: rms   28  max  170 um   stone removed up to  184 um
+  lap  5 mm long: rms   25  max  162 um   stone removed up to  168 um
+  lap 10 mm long: rms   24  max  159 um   stone removed up to  184 um
+  lap 20 mm long: rms   20  max  147 um   stone removed up to  169 um
+A short lap takes the proud joins down to the hollows beside them; the hollows set what is left.
