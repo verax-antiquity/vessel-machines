@@ -30,11 +30,11 @@ What any method must reach, from papers 1–3:
 
 | Feature | UnchartedX set | Source |
 |---|---|---|
-| Oval (2 per turn) | 11–38 µm, median 14 | paper 1; modref/compare.txt |
+| Oval (2 per turn) | 11–38 µm, median 14 (upper limits) | paper 3 v3, measures.txt |
 | Out-of-round: peak-to-peak radius after centring, includes the oval and scan noise | PV001 51, Vase-5 61, Vase-2 105, Vase-3 111, Vase-1 146 µm (Vase-2 and -3 re-framed, see section 5.8) | machines/review/oor_target.txt |
 | Higher lobes (oval also removed) | PV001 48, Vase-5 52 µm | same |
 | Same measures on a perfect copy with each scan's own gaps and noise | PV001 42 / 41, Vase-5 17 / 17 µm | same |
-| Bore centred on outside | 0.02–0.16 mm | paper 3 |
+| Bore centred on outside | 0.02–0.16 mm (3 vases; below 0.1 mm an upper limit) | paper 3 |
 | Outline | smooth; no flank dips (PV001, Vase-5); a machine that leaves a dip or hollow matches on rms only | papers 2, 3 |
 | Design ratios | none beat chance (π, φ, simple fractions) | ratios/findings_ratios.md |
 | Scanner floor for oval at jar size | ~6–15 µm (best machined vessels; an upper limit) | paper 1 §3.7 |
@@ -79,7 +79,7 @@ What each step adds:
 
 ![Fig. 2](fig4/fig1_roundness_ladder.png)
 
-*Fig. 2. Roundness ladder (simulated): oval and out-of-round at each step. The band shows the UnchartedX oval range (11–38 µm, paper 3); the dashed line shows the Petrie median oval (285 µm).*
+*Fig. 2. Roundness ladder (simulated): oval and out-of-round at each step. The band shows the UnchartedX oval range (11–38 µm, paper 3); the dashed line shows the Petrie median oval (285 µm, all scans pooled; 375 µm per Keyence object in paper 3 v3).*
 
 ![Fig. 3](fig4/fig1b_wobble_oval.png)
 
