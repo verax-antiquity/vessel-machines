@@ -5,7 +5,7 @@ body (10-90%), median over heights. Also with the oval removed (higher lobes). R
 import json, os, numpy as np
 from scipy.signal import medfilt
 S = os.environ['SVM_WORK'] + '/oor/'; L = []
-for n in ['Vase', 'Vase-1', 'Vase-2', 'Vase-3', 'Vase-5']:
+for n in ['Vase', 'Vase-1', 'Vase-2', 'Vase-3', 'Vase-5', 'SYN-Vase', 'SYN-Vase-5']:
     g = json.load(open(S + n + '.json')); z = np.array(g['z']); a = np.array(g['ang'])
     P = np.array([[np.nan if v is None else v for v in r] for r in g['P']], float)
     if a.max() > 7: a = np.radians(a)

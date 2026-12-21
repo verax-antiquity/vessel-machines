@@ -6,6 +6,7 @@ INK, A1, A2, GR = '#1f2937', '#2563eb', '#d97706', '#9ca3af'
 st = ['M1', 'M2', 'M3', 'M4', 'M5']; ov = [392, 149, 33, 26, 16]; oor = [930, 378, 129, 37, 25]
 f, a = plt.subplots(figsize=(6.4, 3.8))
 a.axhspan(11, 38, color=A1, alpha=.12); a.text(-0.1, 14, 'UnchartedX oval 11-38 µm', ha='left', va='center', color=A1, fontsize=8)
+a.axhspan(51, 61, color=INK, alpha=.12); a.text(-0.1, 56, 'UnchartedX out-of-round 51-61 µm (PV001, Vase-5; incl. scan noise)', ha='left', va='center', color=INK, fontsize=8)
 a.axhline(285, color=A2, ls='--', lw=1); a.text(4.1, 300, 'Petrie median oval 285 µm', ha='right', va='bottom', color=A2, fontsize=8)
 a.plot(st, ov, 'o-', color=A1, label='oval'); a.plot(st, oor, 's-', color=INK, label='out-of-round')
 a.set_yscale('log'); a.set_ylabel('µm (log scale)'); a.set_xlabel('ladder step (M5: 8-24 / 20-31 µm, mid shown)')

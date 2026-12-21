@@ -9,7 +9,7 @@
 - The most precise Egyptian-style stone vases in public scans (the "UnchartedX" set, privately held, of unrecorded find history) have ovals of 11–38 µm, and two of them (PV001 and Vase-5) have smooth outlines; Vase-2 and Vase-3 are rough round the circumference (section 5.7), so the clean evidence rests on two vessels. It is often argued that only computer-controlled machining could produce them.
 - We ask a narrower question: could a machine with **no digital or programmable computer** reach the measured precision? Analogue mechanical computation is allowed, and is central: pivots, index stops, templates, pantographs (multiplication), cam discs (addition of cosine steps) and a sprung strip (an analogue spline). We make no claim about who made the vases, or when, and nothing here is evidence for or against their age or authenticity.
 - **Roundness.** A simulated ladder of five machines shows that a worn-in stone pivot, a 360-stop index plate, a guided slide and a rotary lap reach the UnchartedX numbers: oval 26 µm, out-of-round 37 µm, profile 15 µm. In the simulation the oval that remains is the pivot's own wobble copied into the work, which fits Vase-5, whose oval keeps one direction up the body, but not PV001, whose oval turns about 80° (section 5.8).
-- **Outline.** Eight ways of storing the outline are fitted to the real scans, from a carved template to an automatic peg-board of cam discs. A thin strip sprung through pegs on a drawing, with 2–5 carved corner blocks for the tight bends and a 4:1 pantograph, gets all five UnchartedX outlines to 20–40 µm rms (it matches on rms, not on worst point: max 120–190 µm at the strip and block joins, which the scans do not show; a hand lap brings Vase-5 from 29 to 20–28 µm rms but cannot fill the worst, a 150–180 µm hollow), with settings read straight off a drawing; among the machines that reach this level it is the only one that needs no computer at any stage, given a drawing made by hand (templates, radius bars and the pantograph tracer also need none, but carry the template's error or were scored on PV001 only). The pantograph it was designed with is a 17th-century AD device, but it is not essential: at full size, with a 0.24 mm wood or cane strip (or 0.09 mm hammered copper), more corner blocks and pegs set to ±0.05 mm, Vase-1, -2, -3 and -5 come to 20–58 µm rms and PV001 to 54–68 µm (section 5.8). Automatic cam-disc machines reach 12–24 µm on Vase-2, -3 and -5 and 38 µm on Vase-1 (not PV001), but with settings we found by computer fitting (section 6). A machine set by plain number knobs (8–10 arms on fixed pivots, 3 knobs each) reaches 24–68 µm with computer-fitted settings (41–77 µm with realistic setting errors: each pivot and arm set to ±0.1 mm sd on the 4:1 board, ±0.025 mm on the jar), but only 60–150 µm when 14–20 arms are set by compass from a drawing; the arms sit on a 4:1 board (section 5.8).
+- **Outline.** Eight ways of storing the outline are fitted to the real scans, from a carved template to an automatic peg-board of cam discs. A thin strip sprung through pegs on a drawing, with 2–5 carved corner blocks for the tight bends and a 4:1 pantograph, gets all five UnchartedX outlines to 20–40 µm rms (it matches on rms, not on worst point: max 120–190 µm at the strip and block joins, which the scans do not show; a hand lap brings Vase-5 from 29 to 20–28 µm rms but cannot fill the worst, a 150–180 µm hollow), with settings read straight off a drawing; among the machines that reach this level it is the only one that needs no computer at any stage, given a drawing made by hand (templates, radius bars and the pantograph tracer also need none, but carry the template's error or were scored on PV001 only). The pantograph it was designed with is a 17th-century AD device, but it is not essential: at full size, with a 0.24 mm wood or cane strip (or 0.09 mm hammered copper), more corner blocks and pegs set to ±0.05 mm, Vase-1, -2, -3 and -5 come to 20–58 µm rms and PV001 to 54–68 µm, with maxima of 77–394 µm at the joins (section 5.8). This full-size batten is the computer-free candidate that uses no later device. Automatic cam-disc machines reach 12–24 µm on Vase-2, -3 and -5 and 38 µm on Vase-1 (not PV001), but with settings we found by computer fitting (section 6). A machine set by plain number knobs (8–10 arms on fixed pivots, 3 knobs each) reaches 24–68 µm with computer-fitted settings (41–77 µm with realistic setting errors: each pivot and arm set to ±0.1 mm sd on the 4:1 board, ±0.025 mm on the jar), but only 60–150 µm when 14–20 arms are set by compass from a drawing; the arms sit on a 4:1 board (section 5.8).
 - Handles are left out of the machine claim: the scans show they were finished separately.
 - So in simulation the measured rms roundness and outline can be reached without a stored-program digital controller (a Turing-complete computer). In simulation it can be achieved with stiffness, wear-in, many small steps, a fine abrasive, and special-purpose analogue mechanisms of a kind known from the Antikythera mechanism to Kelvin's tide predictor. This is one possible route, not the route, and it is a simulation result still to be tested physically.
 
@@ -23,7 +23,7 @@ This paper tests that counter-argument quantitatively. It is a feasibility study
 **Assumptions.**
 - The vases were worked vertically on a fixed axis and turned a step between passes (paper 2's working hypothesis for the Petrie jars; here only a design choice).
 - A finishing stage (lapping, tumbling or hand polishing) follows shaping. Its effect is modelled for roundness, not for the outline.
-- Handles and other non-round features were worked separately (section 6).
+- Handles and other non-round features were worked separately (section 7).
 
 ## 2. The target
 What any method must reach, from papers 1–3:
@@ -32,13 +32,14 @@ What any method must reach, from papers 1–3:
 |---|---|---|
 | Oval (2 per turn) | 11–38 µm, median 14 | paper 1; modref/compare.txt |
 | Out-of-round: peak-to-peak radius after centring, includes the oval and scan noise | PV001 51, Vase-5 61, Vase-1 146 µm (Vase-2, -3: 0.8–1.3 mm, rough) | machines/review/oor_target.txt |
-| Higher lobes (oval also removed) | PV001 48, Vase-5 52 µm, mostly scan noise | same |
+| Higher lobes (oval also removed) | PV001 48, Vase-5 52 µm | same |
+| Same measures on a perfect copy with each scan's own gaps and noise | PV001 42 / 41, Vase-5 17 / 17 µm | same |
 | Bore centred on outside | 0.02–0.16 mm | paper 3 |
-| Outline | smooth; no flank dips | papers 2, 3 |
+| Outline | smooth; no flank dips (PV001, Vase-5); a machine that leaves a dip or hollow matches on rms only | papers 2, 3 |
 | Design ratios | none beat chance (π, φ, simple fractions) | ratios/findings_ratios.md |
 | Scanner floor | ~6–15 µm | paper 1 §3.7 |
 
-The last two rows matter. Below about 10 µm the scans cannot tell machines apart. And because no special ratios were found, a machine does not need to "know" π or φ: it only needs to copy a smooth curve.
+Peak-to-peak values do not add: removing a 22 µm oval from PV001 lowers its 51 µm peak-to-peak only to 48 µm, because the peak is set by short, sharp lobes, not by the oval. The perfect-copy row shows how much of each value is the scan itself: almost all of PV001's (42 of 51 µm), but only about a third of Vase-5's (17 of 61 µm). So Vase-5 has about 40 µm of real higher-lobe out-of-round; PV001's cannot be told from its scan noise. The ladder's numbers in section 4 contain no scan noise. The scanner-floor rows also matter. Below about 10 µm the scans cannot tell machines apart. And because no special ratios were found, a machine does not need to "know" π or φ: it only needs to copy a smooth curve.
 
 ![Fig. 1](fig4/fig0_target.png)
 
@@ -86,7 +87,7 @@ What each step adds:
 
 ## 5. Outline: the second ladder
 ### 5.1 What shape are the outlines?
-A chain of smoothly joined circular arcs fits every outline to 5–20 µm with about 15 settings. A sum of sine waves (harmonic-synthesiser style) leaves 40–240 µm (`docs/analog/findings_profiles.md`). This holds for modern, Petrie and UnchartedX vessels alike, so it describes smooth outlines in general, not one method. It does mean that machines which build curves from arcs, or follow a bent strip, suit the task, and wave-summing machines do not.
+A chain of smoothly joined circular arcs fits every outline to 5–20 µm with about 15 arcs (about 30–35 numbers: a start point and direction, then a radius and a length for each arc, since smooth joins fix the rest). A sum of sine waves (harmonic-synthesiser style) leaves 40–240 µm (`docs/analog/findings_profiles.md`). This holds for modern, Petrie and UnchartedX vessels alike, so it describes smooth outlines in general, not one method. It does mean that machines which build curves from arcs, or follow a bent strip, suit the task, and wave-summing machines do not.
 
 ![Fig. 4](fig4/fig5b_arcs_vs_waves.png)
 
@@ -153,7 +154,7 @@ Losses that are the same on every run (backlash, most frame give, the average ef
 
 With a realistic budget (backlash 20 µm, give 20 µm per mm of cut, wear 50 µm per job, stick-slip 5 µm, heat 10 µm), the machine leaves about 13 µm of shape error that cannot be tuned out. Its bumps round the circumference are 0.028 mm, matching PV001 (0.03 mm). A rough budget gives 0.10 mm, or 0.05 mm after polishing, and does not match.
 
-In simulation the machine stays inside the scan only if tool wear is held below about 60–100 µm per job and stick-slip below about 8 µm (the one-at-a-time sensitivity table is in section 5.8). These budgets are assumptions, not measured values for stone. That means frequent sharpening, a hard tool, or light finishing passes. Backlash and frame give hardly matter.
+In simulation the machine stays inside the scan only if tool wear is held below about 60–100 µm per job and stick-slip below about 8 µm (the one-at-a-time sensitivity table is in section 5.8). That means frequent sharpening, a hard tool, or light finishing passes. Backlash on a one-way feed does not matter, and frame give matters only above about 50 µm per mm of cut. These budgets are assumptions, not measured values for stone.
 
 ![Fig. 9](fig4/fig6_loss_chain.png)
 
@@ -168,7 +169,7 @@ With the realistic budget, all three machines give round-the-jar bumps of 0.025-
 The limit is therefore set by the cutting stage, mainly tool wear, and not by how the outline is stored. The batten is slightly better, because its 4:1 pantograph divides play and jitter by four.
 
 ### 5.5 Arc knobs: settings as numbers
-The outlines are well described by 8–10 arcs. In P6b each arc is an arm on its own pivot, set by three knobs (pivot across, pivot up, arm length) on cross-slides with scales. A height rod hands the tool from arm to arm. Because every arc is placed from its own pivot, setting errors stay local:
+The outlines are well described by 8–10 arcs. In P6b each arc is an arm on its own pivot, set by three knobs (pivot across, pivot up, arm length) on cross-slides with scales, laid out on a 4:1 board so that board errors reach the jar divided by 4. A height rod hands the tool from arm to arm. Because every arc is placed from its own pivot, setting errors stay local:
 
 | Vessel | Arms (knobs) | Ideal | Board errors 0.1 mm | 0.2 mm |
 |---|---|---|---|---|
@@ -239,7 +240,7 @@ Scripts and outputs are in `machines/review/`.
 **Settings found by hand** (`hand_setup.txt`). We set each machine with only a drawing, a ruler and dividers.
 - Discs, rule "throw = rise of the drawing over one disc spacing": 140–390 µm rms on PV001 after one trial cut, and 0.3–4 mm on the other vessels, because small reading errors add up along the outline. Discs need computed settings.
 - Arc knobs, each arm set by drawing a circle through three points of the drawing: 59–153 µm rms with 14–20 arms (max 266–853 µm), against 24–68 µm for computer-fitted arms. The limit is where the joins fall, not reading error.
-- The batten, templates and radius bars are set straight from the drawing, so only they are computer-free end to end.
+- The batten, templates, radius bars and the pantograph tracer (which copies a template) are set straight from the drawing, so only they are computer-free end to end. Of these, only the batten was scored on all five vessels.
 
 **Number of settings** (`dof_check.txt`). The disc, batten and arc-knob fits use 24–40 numbers. An evenly knotted cubic spline with the same 24–40 numbers reaches only 145–390 µm rms on the same outlines, against 12–31 µm for the machines on Vase-5. So the good fits are not just a matter of enough free numbers: arcs placed where the outline turns suit these outlines far better. None of the methods predicts a removed band of a lip or foot, so the fits describe the outlines; they do not single out a machine.
 
@@ -279,7 +280,7 @@ So every part could be made with hand tools, but several are later analogies, no
 ## 6. Setting the machines without a computer
 The batten, radius bars and templates take their settings straight from a drawing. The cam-disc, wrapping-band and rolling-bar machines do not: we found their settings by least-squares fitting on a computer. An ancient maker would need another way. Possible routes, none yet tried in practice (see section 8.3):
 - **Two machines, as with tides.** Kelvin's tide work used one machine to *analyse* records into components (the harmonic analyser, an integrator) and another to *predict* (the tide predictor, a summing machine). Here an analysing device would trace a master drawing and output disc settings, and the disc machine would then cut the jar.
-- **Windowed moment analyser (suggested by review).** A stylus follows the master drawing; over each window a planimeter or disc-and-wheel integrator (Amsler 1854; Thomson 1876) reads the area, first moment and second moment of the change in radius. Those give each disc's throw, start and width directly. A harmonic analyser on its own would give the wrong parameters, because the discs are local steps, not sine waves.
+- **Windowed moment analyser (suggested by review).** A stylus follows the master drawing; over each window a planimeter or disc-and-wheel integrator (Amsler 1856; Thomson 1876) reads the area, first moment and second moment of the change in radius. Those give each disc's throw, start and width directly. A harmonic analyser on its own would give the wrong parameters, because the discs are local steps, not sine waves.
 - **Arc-first, then a table.** Find arc centres and radii on the drawing by compass (the outlines are arc chains), then pick disc settings for each arc from a pre-made table or set of standard cams.
 - **Local differences.** A stylus traces the drawing and a pair of dividers reads the change in radius over each window; each reading sets one disc. This needs no maths but 5–10× the discs (section 5.4).
 - **Trial and correction.** Cut a test piece, compare it with a template with feelers, shift the peg runs, repeat. The machine and template together do a physical least-squares fit.
