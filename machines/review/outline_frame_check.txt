@@ -1,0 +1,4 @@
+Vase-2: body 289 heights; normal distance rms 228 um, max 1030 um (shift dz 4.54 mm, dr -33 um)
+Vase-3: body 275 heights; normal distance rms 205 um, max 869 um (shift dz 3.14 mm, dr -55 um)
+Vase-2 body, batten Rmin 15: re-framed outline 15/61 um (2 blocks); old frame 11/41 um (2 blocks)
+Vase-3 body, batten Rmin 15: re-framed outline 22/98 um (8 blocks); old frame 19/54 um (13 blocks)
