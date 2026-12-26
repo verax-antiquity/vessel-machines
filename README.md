@@ -4,7 +4,7 @@
 
 Simulated analogue machines for the most precise ancient Egyptian-style stone vases, with no stored-program controller. Nothing has been built. Here are designs, fits to real outlines, error simulations and a loss chain from settings to stone.
 
-Code and results behind paper 4 by C. J. Tyrie (Verax Antiquity, ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)): **No Turing machine required** (`papers/paper4_no_turing_machine.md`, supplement in `papers/paper4_supplement.md`).
+Code and results behind paper 4 by C. J. Tyrie (Verax Antiquity, ORCID [0009-0003-9218-1573](https://orcid.org/0009-0003-9218-1573)): **No Turing machine required** ([doi:10.5281/zenodo.25657931](https://doi.org/10.5281/zenodo.25657931); `papers/paper4_no_turing_machine.md`, supplement in `papers/paper4_supplement.md`).
 
 The measurements it builds on are in [stone-vessel-metrology](https://github.com/verax-antiquity/stone-vessel-metrology) (papers 1–3, [doi:10.5281/zenodo.25421296](https://doi.org/10.5281/zenodo.25421296)). That repo holds the scan pipeline, the `stonevessel` package and the measured roundness tables. This repo uses them; it does not copy them.
 
