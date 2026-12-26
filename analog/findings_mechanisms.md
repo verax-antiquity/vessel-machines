@@ -41,7 +41,7 @@ Both now think PV001 is modern or reworked.
 
 ## What it adds up to
 - Simple non-programmable drawing methods (radius bar, string and pins, sliding pivot) describe every
-  vessel's profile to near the scanner's level with 5-15 settings. That supports the user's core claim:
+  vessel's profile to near the scanner's level with 5-15 settings. That supports the author's core claim:
   **no computer is needed to make these shapes.** It doesn't tell which method was used.
 - ~~The UnchartedX vases stand out: abrupt joins vs smooth CNC hand-overs.~~ **Checked on 26 modern machined
   vessels (`blend_gain.txt`): it does not hold.** Both UnchartedX vases gain under 1% from blending, but so do
@@ -62,7 +62,7 @@ A rotating part starts 415 µm out of round. A rigid lap grinds the high spots, 
 Meaning: a sloppy spindle plus fine abrasive and a long lap reaches the UnchartedX oval level (11–38 µm) without any precise part. This is a toy 2-D model, not a full machine.
 
 ## 7. Machine error budgets (machine_error_sims.py/.txt). Spec: oval 11-38 um, profile residual ~16-20 um
-- **Indexed vertical milling (R 50 mm):** 150 stops per turn still leave 11 um facets; 360 stops leave 2 um. Index angle error hardly matters (0.2 deg gives 6 um). **The reach of the cut at each stop is what matters:** 5 um random reach error gives 26 um out of round, and 20 um gives 80 um. That roughness is spread over many lobes; the oval part is under 1-5 um. Our vessels' out-of-round is mostly a clean oval, so milled stops alone do not match it. A final rotary lap or turning pass (lap_sim: grit-limited, 9-27 um) would be needed after milling. This fits the user's hypothesis as "milled, then lapped round", not as milling alone.
+- **Indexed vertical milling (R 50 mm):** 150 stops per turn still leave 11 um facets; 360 stops leave 2 um. Index angle error hardly matters (0.2 deg gives 6 um). **The reach of the cut at each stop is what matters:** 5 um random reach error gives 26 um out of round, and 20 um gives 80 um. That roughness is spread over many lobes; the oval part is under 1-5 um. Our vessels' out-of-round is mostly a clean oval, so milled stops alone do not match it. A final rotary lap or turning pass (lap_sim: grit-limited, 9-27 um) would be needed after milling. This fits the author's hypothesis as "milled, then lapped round", not as milling alone.
 - **Radius bar with sloppy pivot:** abrasion cuts to the deepest reach, so repeated strokes clean up the play. With 50 um play: 1 stroke gives 111 um p-p; 10 give 48; 100 give 16 um (rms 2 um). With 200 um play and 100 strokes: 36 um. Bar length barely matters. **A crude bar reaches the profile spec if worked many strokes with abrasive.**
 - **Template follower:** error = template error / reduction. Reaching 20 um needs a 100 um template with a 5x pantograph reduction, or a 20 um template copied 1:1. The tip radius sets the tightest concave curve possible (rim and neck corners).
 - **Overall:** every method reaches the spec only through averaging: many abrasive strokes, a lap, or a reduction linkage. None needs a precise part to begin with, and none needs computation. The oval-dominant out-of-round points to a rotary finishing step (lap or lathe), not milled stops alone.

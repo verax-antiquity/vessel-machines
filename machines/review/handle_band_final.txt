@@ -1,0 +1,26 @@
+FINAL version of the between-handle measurement (replaces the numbers of handle_band.py / handle_band_check.py, whose "rest" was the median over
+several windows, which smooths bumps out and made the contrast too large). Axis with wall slope included (axis_model.py), from rows outside the band.
+One window = as tall as the band, averaged over its height; the band and every other window are treated the same way: same angles, 10 mm clear of the
+handles, 9 degree median, spread = 2nd-98th percentile of the wall's distance SQUARE TO THE WALL (radial x cos slope), um.
+Also with each window given its own best centre, and the single-height max-min (mm, square to the wall) a dial gauge would read.
+
+Vase: band 30-46 of 120 mm, wall 11-22 deg from upright
+    body axis : band 77 um | below 44 (max 46, 2 windows) | above 42 (max 52, 11 windows) | ratio to median of all 1.8, to the WORST other window 1.5
+    own centre: band 84 um | below 35 (max 40, 2 windows) | above 40 (max 51, 11 windows) | ratio 2.1, to worst 1.6
+    single height: band 0.15 mm (0.12-0.17) | other heights 0.09 (0.06-0.15)
+Vase-1: band 94-112 of 146 mm, wall 2-32 deg from upright
+    body axis : band 412 um | below 107 (max 133, 13 windows) | above 50 (max 50, 1 windows) | ratio to median of all 3.9, to the WORST other window 3.1
+    own centre: band 188 um | below 101 (max 120, 13 windows) | above 42 (max 42, 1 windows) | ratio 2.0, to worst 1.6
+    single height: band 0.64 mm (0.47-4.37) | other heights 0.18 (0.12-0.30)
+Vase-2: band 44-58 of 76 mm, wall 20-45 deg from upright
+    body axis : band 204 um | below 66 (max 81, 6 windows) | above none | ratio to median of all 3.1, to the WORST other window 2.5
+    own centre: band 197 um | below 62 (max 70, 6 windows) | above none | ratio 3.2, to worst 2.8
+    single height: band 0.31 mm (0.22-0.34) | other heights 0.11 (0.09-0.35)
+Vase-3: band 50-62 of 76 mm, wall 40-55 deg from upright
+    body axis : band 334 um | below 47 (max 63, 8 windows) | above none | ratio to median of all 7.2, to the WORST other window 5.3
+    own centre: band 183 um | below 42 (max 61, 8 windows) | above none | ratio 4.3, to worst 3.0
+    single height: band 0.39 mm (0.25-0.50) | other heights 0.11 (0.07-0.17)
+Vase-5: band 94-106 of 126 mm, wall 14-26 deg from upright
+    body axis : band 216 um | below 51 (max 64, 22 windows) | above none | ratio to median of all 4.2, to the WORST other window 3.4
+    own centre: band 112 um | below 48 (max 55, 22 windows) | above none | ratio 2.3, to worst 2.0
+    single height: band 0.28 mm (0.14-0.44) | other heights 0.10 (0.07-0.17)

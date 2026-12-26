@@ -116,7 +116,7 @@ With 10 H discs the whole machine has 34 discs. The leftover off the handle (~23
 The lever trick halves the disc count. Tying height straight to the board fails at the lip, because the lip runs almost sideways. Animation: over_top.html. (The base, A, B and C runs with more discs were still going when this was written.)
 
 ## Lip with radius as the board (swap_lip.py) — dropped
-With the radius as the board and the pegs setting height, the lip fits well: 6 discs per leg give 6–10 µm. But this needs a second pass with the machine set up the other way round. The user dropped the two-pass machine (20 Dec 2026); the result is kept for the record only.
+With the radius as the board and the pegs setting height, the lip fits well: 6 discs per leg give 6–10 µm. But this needs a second pass with the machine set up the other way round. The author dropped the two-pass machine (20 Dec 2026); the result is kept for the record only.
 
 ## Over-the-top machine on other UnchartedX vases (height = board, single pass; base underside and rim top excluded)
 Best of 3 attempts per fit (rms / max / lip max, µm):

@@ -1,0 +1,47 @@
+Closing the loop on the strip and blocks: correct the BOARD, not the stone.
+On the board the strip can be compared with the drawn line. Wherever the gap can be seen, the maker adds a peg there (strip) or splits
+the corner block in two (block), and looks again. Nothing is calculated and nothing is compared with the scan until the end.
+gap seen    = smallest gap between strip and line that the maker notices ON THE BOARD (0.3 mm; by eye or a feeler)
+line wander = the drawn line itself is wrong: smooth error, sd on the board, varying over ~20 mm of board (hand drawing). The maker cannot see this.
+setting     = every peg and block is set off the line by this sd on the board, independently, and re-set never.
+Strip = smooth curve through the pegs, meeting each block along the line's direction (as batten_blocks.py). Limits: pegs no closer than 6 mm on the board, blocks not shorter than 2 mm.
+'bend' = share of the strip bent tighter than its limit Rmin (the strip would then stand off the pegs, so the fit is optimistic there).
+rms / worst point against the scan, um on the jar; median of 9 builds.   python strip_corrected.py > strip_corrected.txt
+Full size: gap seen 0.1 mm (feeler), errors below are on the full-size drawing, so they reach the jar undivided.
+
+4:1 board | exact line and pegs
+  Vase     first try   24 / 161, 4 blocks 36 pegs | corrected   16 /  42, 8 blocks 36 pegs, bend 0%
+  Vase-1   first try   43 / 121, 5 blocks 41 pegs | corrected   31 /  76, 5 blocks 55 pegs, bend 2%
+  Vase-2r  first try   36 / 173, 3 blocks 30 pegs | corrected   19 /  71, 6 blocks 31 pegs, bend 0%
+  Vase-3r  first try   27 / 121, 3 blocks 31 pegs | corrected   23 /  70, 5 blocks 36 pegs, bend 2%
+  Vase-5   first try   34 / 188, 2 blocks 34 pegs | corrected   23 /  62, 2 blocks 37 pegs, bend 1%
+4:1 board | pegs/blocks +-0.1, line +-0.1 mm
+  Vase     first try   42 / 162, 4 blocks 36 pegs | corrected   38 /  90, 7 blocks 36 pegs, bend 0%
+  Vase-1   first try   55 / 162, 5 blocks 41 pegs | corrected   44 / 115, 7 blocks 62 pegs, bend 3%
+  Vase-2r  first try   49 / 187, 3 blocks 30 pegs | corrected   37 /  92, 6 blocks 32 pegs, bend 0%
+  Vase-3r  first try   44 / 135, 3 blocks 31 pegs | corrected   41 / 108, 5 blocks 36 pegs, bend 3%
+  Vase-5   first try   51 / 217, 2 blocks 34 pegs | corrected   44 / 112, 2 blocks 41 pegs, bend 2%
+4:1 board | pegs/blocks +-0.1, line +-0.3 mm
+  Vase     first try   83 / 199, 4 blocks 36 pegs | corrected   81 / 195, 7 blocks 36 pegs, bend 0%
+  Vase-1   first try   90 / 250, 5 blocks 41 pegs | corrected   85 / 222, 7 blocks 61 pegs, bend 3%
+  Vase-2r  first try   84 / 248, 3 blocks 30 pegs | corrected   81 / 189, 6 blocks 31 pegs, bend 1%
+  Vase-3r  first try   81 / 231, 3 blocks 31 pegs | corrected   80 / 216, 5 blocks 36 pegs, bend 2%
+  Vase-5   first try   90 / 271, 2 blocks 34 pegs | corrected   84 / 212, 2 blocks 40 pegs, bend 1%
+full size, 0.24 mm wood strip | exact line and pegs
+  Vase     first try   61 / 413, 3 blocks 33 pegs | corrected   18 /  96, 8 blocks 33 pegs, bend 0%
+  Vase-1   first try   66 / 909, 36 blocks 70 pegs | corrected   23 /  69, 41 blocks 70 pegs, bend 11%
+  Vase-2r  first try  110 / 603, 5 blocks 29 pegs | corrected   19 /  65, 11 blocks 29 pegs, bend 0%
+  Vase-3r  first try   44 / 305, 12 blocks 36 pegs | corrected   30 / 195, 14 blocks 37 pegs, bend 4%
+  Vase-5   first try   32 / 231, 11 blocks 41 pegs | corrected   32 / 231, 11 blocks 41 pegs, bend 1%
+full size, 0.24 mm wood strip | pegs/blocks +-0.1, line +-0.1 mm
+  Vase     first try  158 / 525, 3 blocks 33 pegs | corrected  141 / 431, 9 blocks 44 pegs, bend 20%
+  Vase-1   first try  157 / 911, 35 blocks 69 pegs | corrected  138 / 426, 46 blocks 73 pegs, bend 39%
+  Vase-2r  first try  183 / 652, 5 blocks 29 pegs | corrected  137 / 396, 11 blocks 43 pegs, bend 29%
+  Vase-3r  first try  164 / 375, 12 blocks 36 pegs | corrected  161 / 397, 14 blocks 48 pegs, bend 22%
+  Vase-5   first try  155 / 456, 11 blocks 41 pegs | corrected  153 / 449, 11 blocks 54 pegs, bend 26%
+full size, 0.24 mm wood strip | pegs/blocks +-0.1, line +-0.3 mm
+  Vase     first try  351 / 897, 3 blocks 33 pegs | corrected  344 / 803, 9 blocks 44 pegs, bend 20%
+  Vase-1   first try  331 / 949, 36 blocks 70 pegs | corrected  331 / 833, 46 blocks 74 pegs, bend 38%
+  Vase-2r  first try  357 / 824, 4 blocks 30 pegs | corrected  343 / 854, 10 blocks 41 pegs, bend 23%
+  Vase-3r  first try  395 / 869, 12 blocks 36 pegs | corrected  360 / 787, 14 blocks 48 pegs, bend 24%
+  Vase-5   first try  350 / 814, 11 blocks 41 pegs | corrected  343 / 814, 11 blocks 54 pegs, bend 25%

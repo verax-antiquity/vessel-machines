@@ -3,14 +3,14 @@ import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt, numpy
 plt.rcParams.update({'font.size': 10, 'axes.spines.top': False, 'axes.spines.right': False})
 INK, A1, A2, GR = '#1f2937', '#2563eb', '#d97706', '#9ca3af'
 # Fig 1 roundness ladder (section 4)
-st = ['M1', 'M2', 'M3', 'M4', 'M5']; ov = [392, 149, 33, 26, 16]; oor = [930, 378, 129, 37, 25]
+st = ['M1', 'M2', 'M3', 'M4', 'M5']; ov = [364, 149, 36, 27, 19]; oor = [1058, 378, 130, 37, 28]
 f, a = plt.subplots(figsize=(6.4, 3.8))
 a.axhspan(11, 38, color=A1, alpha=.12); a.text(-0.1, 14, 'UnchartedX oval 11-38 µm', ha='left', va='center', color=A1, fontsize=8)
-a.axhspan(51, 61, color=INK, alpha=.12); a.text(-0.1, 56, 'UnchartedX out-of-round 51-61 µm (PV001, Vase-5; incl. scan noise)', ha='left', va='center', color=INK, fontsize=8)
+a.axhspan(51, 61, color=INK, alpha=.12); a.text(-0.1, 49, 'UnchartedX out-of-round 51-61 µm\n(PV001, Vase-5; incl. scan noise)', ha='left', va='top', color=INK, fontsize=8)
 a.axhline(285, color=A2, ls='--', lw=1); a.text(4.1, 300, 'Petrie median oval 285 µm', ha='right', va='bottom', color=A2, fontsize=8)
 a.plot(st, ov, 'o-', color=A1, label='oval'); a.plot(st, oor, 's-', color=INK, label='out-of-round')
-a.set_yscale('log'); a.set_ylabel('µm (log scale)'); a.set_xlabel('ladder step (M5: 8-24 / 20-31 µm, mid shown)')
-a.legend(frameon=False, loc='lower left', bbox_to_anchor=(0, .2)); a.set_title('Roundness ladder (simulated)', loc='left', fontsize=10)
+a.set_yscale('log'); a.set_ylabel('µm (log scale)'); a.set_xlabel('ladder step (medians of 9 runs; M5: 9-29 / 20-37 µm, mid shown)')
+a.legend(frameon=False, loc='upper right'); a.set_title('Roundness ladder (simulated)', loc='left', fontsize=10)
 f.tight_layout(); f.savefig('fig1_roundness_ladder.png', dpi=200)
 # Fig 5 fingerprints (section 5.7)
 lab = ['smooth generator', 'CNC G01 1 mm', 'CNC G01 2 mm', 'CNC scallop 0.5 mm', 'hand facets + sand', 'UnchartedX PV001*', 'UnchartedX Vase-5*', 'modern CNC (41)', 'handmade (36)', 'Petrie (49)']
@@ -25,6 +25,6 @@ f.tight_layout(); f.savefig('fig5_fingerprints.png', dpi=200)
 m = ['P4 discs', 'P5 batten', 'P6b arc knobs']; re_ = [0.028, 0.025, 0.029]; ro = [0.101, 0.094, 0.101]
 f, a = plt.subplots(figsize=(6.0, 3.4)); x = np.arange(3)
 a.bar(x - .18, re_, .34, color=A1, label='realistic losses'); a.bar(x + .18, ro, .34, color=GR, label='rough losses')
-a.axhline(0.03, color=A2, ls='--', lw=1); a.text(2.5, 0.032, 'PV001 scan 0.03 mm', ha='right', color=A2, fontsize=8)
-a.set_xticks(x, m); a.set_ylabel('bumps round the jar, mm (median)'); a.legend(frameon=False, loc='upper left')
+a.axhline(0.03, color=A2, ls='--', lw=1); a.text(2.45, 0.031, 'PV001 scan\n0.03 mm', ha='left', color=A2, fontsize=8); a.set_xlim(-.5, 2.95); a.set_ylim(0, .135)
+a.set_xticks(x, m); a.set_ylabel('bumps round the jar, mm (median)'); a.legend(frameon=False, loc='upper left', ncols=2)
 a.set_title('Full loss chain, settings to stone', loc='left', fontsize=10); f.tight_layout(); f.savefig('fig6_loss_chain.png', dpi=200)

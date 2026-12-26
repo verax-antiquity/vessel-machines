@@ -2,20 +2,20 @@ Batten at full size, no pantograph. rms/max um, blocks; strip thickness for the 
 Rmin 15 mm: strip 0.24 mm wood/cane or 0.09 mm hammered copper
   Vase     4 blocks | peg sd 0.00:   54/ 328 | peg sd 0.02:   56/ 328 | peg sd 0.05:   68/ 328
   Vase-1  40 blocks | peg sd 0.00:   29/ 161 | peg sd 0.02:   31/ 161 | peg sd 0.05:   39/ 161
-  Vase-2   9 blocks | peg sd 0.00:   37/ 287 | peg sd 0.02:   41/ 287 | peg sd 0.05:   54/ 287
-  Vase-3  19 blocks | peg sd 0.00:   41/ 325 | peg sd 0.02:   43/ 325 | peg sd 0.05:   58/ 325
-  Vase-5  13 blocks | peg sd 0.00:   20/  77 | peg sd 0.02:   25/  94 | peg sd 0.05:   47/ 131
+  Vase-2r  8 blocks | peg sd 0.00:   44/ 330 | peg sd 0.02:   47/ 330 | peg sd 0.05:   60/ 330
+  Vase-3r 12 blocks | peg sd 0.00:   42/ 305 | peg sd 0.02:   44/ 305 | peg sd 0.05:   60/ 305
+  Vase-5  13 blocks | peg sd 0.00:   20/  77 | peg sd 0.02:   25/  92 | peg sd 0.05:   47/ 135
 Rmin 25 mm: strip 0.40 mm wood/cane or 0.15 mm hammered copper
-  Vase     5 blocks | peg sd 0.00:   63/ 363 | peg sd 0.02:   65/ 363 | peg sd 0.05:   74/ 363
+  Vase     5 blocks | peg sd 0.00:   63/ 363 | peg sd 0.02:   65/ 363 | peg sd 0.05:   76/ 363
   Vase-1  51 blocks | peg sd 0.00:   28/ 167 | peg sd 0.02:   29/ 167 | peg sd 0.05:   33/ 167
-  Vase-2  31 blocks | peg sd 0.00:   42/ 333 | peg sd 0.02:   44/ 333 | peg sd 0.05:   54/ 333
-  Vase-3  39 blocks | peg sd 0.00:   41/ 336 | peg sd 0.02:   43/ 336 | peg sd 0.05:   51/ 336
-  Vase-5  32 blocks | peg sd 0.00:   21/  94 | peg sd 0.02:   26/ 101 | peg sd 0.05:   42/ 134
+  Vase-2r 29 blocks | peg sd 0.00:   48/ 361 | peg sd 0.02:   50/ 361 | peg sd 0.05:   59/ 361
+  Vase-3r 29 blocks | peg sd 0.00:   38/ 314 | peg sd 0.02:   40/ 314 | peg sd 0.05:   51/ 314
+  Vase-5  32 blocks | peg sd 0.00:   21/  94 | peg sd 0.02:   26/ 101 | peg sd 0.05:   42/ 129
 Rmin 40 mm: strip 0.64 mm wood/cane or 0.24 mm hammered copper
-  Vase     7 blocks | peg sd 0.00:   69/ 394 | peg sd 0.02:   71/ 394 | peg sd 0.05:   79/ 394
+  Vase     7 blocks | peg sd 0.00:   69/ 394 | peg sd 0.02:   71/ 394 | peg sd 0.05:   81/ 394
   Vase-1  52 blocks | peg sd 0.00:   29/ 172 | peg sd 0.02:   29/ 172 | peg sd 0.05:   32/ 172
-  Vase-2  42 blocks | peg sd 0.00:   43/ 356 | peg sd 0.02:   44/ 356 | peg sd 0.05:   48/ 356
-  Vase-3  44 blocks | peg sd 0.00:   71/ 388 | peg sd 0.02:   71/ 388 | peg sd 0.05:   74/ 388
-  Vase-5  60 blocks | peg sd 0.00:   18/  94 | peg sd 0.02:   20/  96 | peg sd 0.05:   32/ 126
+  Vase-2r 41 blocks | peg sd 0.00:   49/ 379 | peg sd 0.02:   49/ 379 | peg sd 0.05:   52/ 379
+  Vase-3r 40 blocks | peg sd 0.00:   71/ 389 | peg sd 0.02:   71/ 389 | peg sd 0.05:   75/ 389
+  Vase-5  60 blocks | peg sd 0.00:   18/  94 | peg sd 0.02:   20/  95 | peg sd 0.05:   32/ 126
 loss chain PV001, 4:1 pantograph (play, stick-slip / 4) : left 11.2 um, bump 0.024 mm
 loss chain PV001, full size (undivided)                 : left 12.2 um, bump 0.027 mm

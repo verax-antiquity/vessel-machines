@@ -1,7 +1,7 @@
-"""(Optional 4th argument: first choose the tilt that makes the handle-free slices roundest, jarmaker.bowl.tilt_search.)
+"""(Optional 4th argument: first choose the tilt that makes the handle-free slices roundest, stonevessel.bowl.tilt_search.)
 Re-measure Vase-2 and Vase-3 in a correct frame. The standard set-up (find_axis) fails on these squat vases.
 Here: start from the scan's own frame (already near the axis on both), then refine the axis twice through the
-fitted slice centres (jarmaker.bowl.bowl_profiles). Writes a radius grid like the others (z, P, ang) and the
+fitted slice centres (stonevessel.bowl.bowl_profiles). Writes a radius grid like the others (z, P, ang) and the
 median oval and centre-line scatter, so it can be checked against paper 1 (Vase-2 18-48 um, Vase-3 9 um)."""
 import sys, json, numpy as np, trimesh
 from stonevessel.bowl import load, bowl_profiles, tilt_search

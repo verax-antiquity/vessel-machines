@@ -1,6 +1,6 @@
 """Error budgets for simple machines versus the UnchartedX spec.
 Spec (from our data): oval 11-38 um (median 14); profile residual to 5-6 arcs ~16-20 um; scanner floor 6-15 um.
-A) Vertical milling with indexed rotation (user's hypothesis): N stops per turn, random index error s_deg,
+A) Vertical milling with indexed rotation (author's hypothesis): N stops per turn, random index error s_deg,
    tool reach error per pass e_um. Output: facet depth, oval (2-lobe) amplitude p-p, total out-of-round.
 B) Radius bar: pivot play p, bar length L. Each height gets K abrasive strokes; the surface is cut to the
    deepest reach (envelope). Output: profile error p-p and rms after removing a best arc.

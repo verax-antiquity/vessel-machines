@@ -1,0 +1,23 @@
+How steady does the pivot have to be? Machine M4 (360-hole plate, guided slide, rotary lap with 20 um grit) with worse and worse pivots, up to M1's wooden peg.
+The pivot has two faults: WOBBLE that repeats every turn (2 per turn, peak to peak, um) and random LOOSENESS (sideways play, um).
+machines.py fixes the looseness during lapping at 50 um whatever the pivot; here the lap runs on the same loose pivot as the cutting.
+Median and range over seeds; oval and out-of-round as in paper 4 section 4. python wooden_peg.py > wooden_peg.txt
+pivot                          vase    wobble  loose |  oval (range)    | out-of-round (range)   | profile   (um)
+worn-in stone pivot (M4)       Vase        30     50 |    27 (26-32)|     36 (33-39)        |    40
+worn-in stone pivot (M4)       Vase-5      30     50 |    27 (26-32)|     36 (33-39)        |    40
+WOODEN PEG, no lap             Vase       300    300 |   306 (283-335)|    540 (467-633)      |    40
+WOODEN PEG + lap               Vase       300    300 |   294 (280-322)|    316 (299-345)      |    37
+WOODEN PEG + lap               Vase-5     300    300 |   294 (280-322)|    316 (299-345)      |    41
+WOODEN PEG + 4x the lapping    Vase       300    300 |   299 (289-309)|    320 (297-328)      |    37
+loose only                     Vase        30    100 |    29 (24-39)|     41 (31-53)        |    40
+loose only                     Vase        30    200 |    30 (24-46)|     45 (41-61)        |    39
+loose only                     Vase        30    300 |    31 (25-53)|     50 (47-80)        |    38
+loose only, 4x the lapping     Vase        30    300 |    31 (23-44)|     59 (47-64)        |    38
+wobbly only                    Vase        40     50 |    37 (36-42)|     45 (42-49)        |    40
+wobbly only                    Vase        50     50 |    47 (46-52)|     54 (52-59)        |    40
+wobbly only                    Vase        75     50 |    72 (71-77)|     78 (76-83)        |    40
+wobbly only                    Vase       100     50 |    97 (95-102)|    103 (101-107)      |    40
+wobbly only                    Vase       150     50 |   147 (145-152)|    153 (150-156)      |    40
+wobbly only                    Vase       300     50 |   297 (295-302)|    303 (299-306)      |    39
+
+Target (paper 3): oval 11-38 um. Cleanest scans: out-of-round 51-61 um including scan noise.

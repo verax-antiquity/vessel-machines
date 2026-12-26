@@ -1,0 +1,36 @@
+Can hand rubbing leave the wall between the handles as cleanly curved as the scans show? Scored like band_block_or_hand.py: own best arc per side, 10 mm clear of
+the handles; left = rms after the arc (um), bow = middle against the ends on a body-centred circle (um).
+Scans, 10 sides: left 11-48 um (median 20), |bow| 8-105 um (median 84); body treated the same: left 6-22.
+Model, along the curve only (a rubbing stone is taller than the 12-18 mm band, so height is averaged): one side, 140 deg of a 45 mm radius (110 mm).
+A rubbing stone of face width w rests on the wall by itself (free to sink and tilt, elastic contact of depth 'soft'), so high spots under it go first; it wears too
+(wear = stone lost / wall lost) and so shapes itself to the wall. Bout = rubbing at one spot, taking 'bout' um on average, then the maker moves on.
+Where: random, times a personal habit (smooth uneven preference of +-habit). Checking: after each layer of about 30 um the maker compares the wall with a
+template (error 'gauge' um rms, new each time, smooth over 15 mm) and works more where it reads high; none = never checks. Start: rough wall, 100 um rms lumps
+of about 5 mm. Total taken off: stock. Guided block: same stone, but its position and tilt are held by a guide with 'play', on an arc whose centre is off. 60 runs each.
+Real pressure, habit and gauge errors are NOT known: the ranges are guesses, wide on purpose. No scan noise is added (it would add about 6 um in quadrature).
+
+case                                                             left um: median (5-95%)          |bow| um    <=20  <=48
+narrow or flat stone, 5 mm touching; never checks                     87 ( 55- 127)       131 (  8- 393)      0%    2%
+narrow or flat stone, 5 mm touching; checks, gauge +-100 um           33 ( 21-  46)        62 (  8- 144)      3%   95%
+narrow or flat stone, 5 mm touching; checks, gauge +-30 um            13 (  8-  23)        20 (  1-  66)     85%  100%
+20 mm stone worn to the curve; never checks                           52 ( 13-  95)       233 ( 25- 474)     10%   38%
+20 mm stone worn to the curve; checks, gauge +-100 um                 33 ( 21-  48)        62 ( 17- 169)      3%   95%
+20 mm stone worn to the curve; checks, gauge +-30 um                  20 ( 16-  25)        25 (  2-  75)     53%  100%
+40 mm stone worn to the curve; never checks                            5 (  3-  10)       604 (464- 708)     98%  100%
+40 mm stone worn to the curve; checks, gauge +-100 um                 34 ( 19-  56)       131 ( 63- 211)     10%   90%
+40 mm stone worn to the curve; checks, gauge +-30 um                  32 ( 22-  44)       128 ( 94- 168)      3%  100%
+60 mm stone worn to the curve; never checks                            4 (  2-   5)       550 (462- 616)    100%  100%
+60 mm stone worn to the curve; checks, gauge +-100 um                  8 (  4-  14)       368 (320- 410)     98%  100%
+60 mm stone worn to the curve; checks, gauge +-30 um                   6 (  3-   9)       385 (348- 422)    100%  100%
+  40 mm, gauge 100: soft pad (50 um give)                             41 ( 27-  67)       124 ( 57- 205)      2%   65%
+    very hard contact (3 um)                                          33 ( 17-  53)       132 ( 65- 214)     10%   90%
+    long bouts (10 um each)                                           34 ( 17-  53)       120 ( 40- 227)     13%   83%
+    short bouts (1 um)                                                35 ( 19-  58)       123 ( 35- 190)      8%   88%
+    no habit                                                          33 ( 19-  56)       132 ( 50- 199)      7%   90%
+    strong habit                                                      34 ( 18-  56)       131 ( 63- 223)      8%   90%
+    1.5 mm taken off                                                  75 ( 53- 104)       149 ( 41- 242)      0%    3%
+    stone does not wear                                               14 (  8-  29)       148 ( 90- 201)     77%  100%
+    stone wears as fast as wall                                       37 ( 21-  62)       127 ( 53- 209)      5%   78%
+    never checks, 1.5 mm off                                          11 (  9-  13)      1724 (1502-1955)     98%   98%
+  guided block 40 mm, 5 um play                                        1 (  1-   2)        33 (  4-  89)    100%  100%
+  guided block 40 mm, 20 um play                                       5 (  3-   8)        38 (  8-  97)    100%  100%

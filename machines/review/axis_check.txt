@@ -1,0 +1,31 @@
+Five vases: centre of each slice, axis fitted with the wall slope included (axis_model.py) from rows outside the handle band, against the old straight line.
+Then the band between the handles, per vase: averaged shape (same measure as handle_band_check.py, 10 mm clear) and single-height max-min (as the dial gauge),
+about: old line axis; corrected axis; corrected axis from rows below only; from rows above only; the band's own best centre.
+
+Vase: slice centres off the axis (median, rows outside the band): straight line 6 um, corrected 6 um; leftover tilt of the grid 0.01 deg; band 30-46 of 120 mm; slope there 21 to 11 deg
+    old straight line  averaged: band   76 um, rest   47 um, ratio  1.6 | side A - side B   +16 um | single height 0.15 mm (0.12-0.18)
+    corrected          averaged: band   76 um, rest   47 um, ratio  1.6 | side A - side B   +16 um | single height 0.15 mm (0.12-0.18)
+    rows below only    averaged: band   99 um, rest  104 um, ratio  1.0 | side A - side B   +29 um | single height 0.17 mm (0.14-0.19)
+    rows above only    averaged: band   77 um, rest   47 um, ratio  1.6 | side A - side B   +16 um | single height 0.15 mm (0.11-0.17)
+    band own centre    averaged: band   82 um, rest   38 um, ratio  2.2 | side A - side B    +4 um | single height 0.14 mm (0.11-0.17)
+Vase-1: slice centres off the axis (median, rows outside the band): straight line 23 um, corrected 22 um; leftover tilt of the grid 0.05 deg; band 94-112 of 146 mm; slope there -18 to -36 deg
+    old straight line  averaged: band  441 um, rest  102 um, ratio  4.3 | side A - side B  +282 um | single height 0.68 mm (0.56-4.81)
+    corrected          averaged: band  440 um, rest  103 um, ratio  4.3 | side A - side B  +282 um | single height 0.67 mm (0.52-4.79)
+    rows below only    averaged: band  419 um, rest  102 um, ratio  4.1 | side A - side B  +260 um | single height 0.66 mm (0.51-4.78)
+    rows above only    averaged: band  442 um, rest  118 um, ratio  3.8 | side A - side B  +287 um | single height 0.69 mm (0.54-4.79)
+    band own centre    averaged: band  210 um, rest   98 um, ratio  2.1 | side A - side B   +11 um | single height 0.60 mm (0.33-4.52)
+Vase-2: slice centres off the axis (median, rows outside the band): straight line 10 um, corrected 12 um; leftover tilt of the grid 0.35 deg; band 44-58 of 76 mm; slope there -20 to -47 deg
+    old straight line  averaged: band  254 um, rest   70 um, ratio  3.6 | side A - side B   +52 um | single height 0.39 mm (0.26-0.45)
+    corrected          averaged: band  234 um, rest   70 um, ratio  3.4 | side A - side B    +5 um | single height 0.36 mm (0.24-0.43)
+    rows below only    averaged: band  234 um, rest   70 um, ratio  3.4 | side A - side B    +5 um | single height 0.36 mm (0.24-0.43)
+    band own centre    averaged: band  241 um, rest   66 um, ratio  3.7 | side A - side B    -7 um | single height 0.37 mm (0.25-0.45)
+Vase-3: slice centres off the axis (median, rows outside the band): straight line 17 um, corrected 9 um; leftover tilt of the grid 0.23 deg; band 50-62 of 76 mm; slope there -41 to -55 deg
+    old straight line  averaged: band  515 um, rest   63 um, ratio  8.2 | side A - side B  -284 um | single height 0.62 mm (0.47-0.84)
+    corrected          averaged: band  501 um, rest   58 um, ratio  8.6 | side A - side B  -249 um | single height 0.59 mm (0.44-0.80)
+    rows below only    averaged: band  504 um, rest   59 um, ratio  8.6 | side A - side B  -254 um | single height 0.60 mm (0.45-0.80)
+    band own centre    averaged: band  262 um, rest   56 um, ratio  4.7 | side A - side B   +24 um | single height 0.34 mm (0.24-0.54)
+Vase-5: slice centres off the axis (median, rows outside the band): straight line 7 um, corrected 7 um; leftover tilt of the grid 0.04 deg; band 94-106 of 126 mm; slope there -15 to -26 deg
+    old straight line  averaged: band  235 um, rest   53 um, ratio  4.4 | side A - side B  +122 um | single height 0.30 mm (0.15-0.48)
+    corrected          averaged: band  237 um, rest   54 um, ratio  4.4 | side A - side B  +117 um | single height 0.30 mm (0.15-0.49)
+    rows below only    averaged: band  235 um, rest   53 um, ratio  4.4 | side A - side B  +115 um | single height 0.30 mm (0.14-0.48)
+    band own centre    averaged: band  120 um, rest   49 um, ratio  2.5 | side A - side B   +10 um | single height 0.21 mm (0.11-0.34)

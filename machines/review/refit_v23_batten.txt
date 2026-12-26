@@ -1,0 +1,5 @@
+Batten + corner blocks (P5, 4:1) on the re-framed outlines of Vase-2 and Vase-3, same model as batten/batten_blocks.py. rms/max um.  > refit_v23_batten.txt
+Vase-2   628 points, height 79.3 mm | Rmin  5:  22/120 um, 4 blocks, 33 pegs | Rmin 10:  28/185 um, 6 blocks, 30 pegs | Rmin 15:  37/287 um, 9 blocks, 30 pegs | Rmin 25:  42/333 um, 31 blocks, 54 pegs | Rmin 40:  43/356 um, 42 blocks, 42 pegs
+Vase-2r  608 points, height 78.1 mm | Rmin  5:  34/173 um, 3 blocks, 30 pegs | Rmin 10:  40/256 um, 4 blocks, 28 pegs | Rmin 15:  44/330 um, 8 blocks, 29 pegs | Rmin 25:  48/361 um, 29 blocks, 52 pegs | Rmin 40:  49/379 um, 41 blocks, 46 pegs
+Vase-3   578 points, height 74.3 mm | Rmin  5:  27/125 um, 2 blocks, 29 pegs | Rmin 10:  48/308 um, 6 blocks, 28 pegs | Rmin 15:  41/325 um, 19 blocks, 42 pegs | Rmin 25:  41/336 um, 39 blocks, 48 pegs | Rmin 40:  71/388 um, 44 blocks, 43 pegs
+Vase-3r  584 points, height 74.8 mm | Rmin  5:  23/121 um, 3 blocks, 31 pegs | Rmin 10:  42/290 um, 4 blocks, 29 pegs | Rmin 15:  42/305 um, 12 blocks, 36 pegs | Rmin 25:  38/314 um, 29 blocks, 47 pegs | Rmin 40:  71/389 um, 40 blocks, 46 pegs

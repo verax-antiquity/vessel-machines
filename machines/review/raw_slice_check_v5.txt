@@ -1,0 +1,30 @@
+Why does Vase-3's wall between the handles read 0.3-0.6 mm in the scan and 0.13 mm on the dial gauge (Young & Dunn 2023)?
+Independent of the grid code: points sampled over the raw mesh, thin slices, own circle fits, own axis (line through circle centres of slices away from the handles).
+For each height: wall slope, max-min of radius over the wall clear of the handles, radial and square to the wall (x cos slope), both sides, each side,
+and with a free centre.905541 mesh vertices, median edge 0.26 mm
+
+Vase-5 (check): axis steps settled to 0.002 deg; centres off the axis, median 8 um; handle rows 94.6-105.9 of 126.5 mm
+  z mm  R mm slope | radial: both  sideA sideB  offset A-B  free centre | square to wall: both  free centre
+     82.5  50.3    -9 |   0.07   0.05  0.07  +0.02   0.07 |   0.07   0.07
+     85.5  49.8   -10 |   0.07   0.07  0.07  +0.01   0.08 |   0.07   0.08
+     88.5  49.2   -11 |   0.08   0.08  0.07  +0.00   0.07 |   0.08   0.07
+     91.5  48.6   -12 |   0.09   0.08  0.09  -0.00   0.10 |   0.09   0.09
+  H  95.0  47.7   -15 |   0.12   0.08  0.09  -0.02   0.09 |   0.11   0.08
+  H  96.0  47.5   -16 |   0.16   0.13  0.12  -0.04   0.13 |   0.15   0.12
+  H  97.0  47.2   -17 |   0.18   0.14  0.12  -0.05   0.12 |   0.17   0.12
+  H  98.0  46.8   -18 |   0.21   0.13  0.16  -0.06   0.13 |   0.20   0.12
+  H  99.0  46.5   -19 |   0.23   0.12  0.16  -0.09   0.15 |   0.22   0.14
+  H 100.0  46.2   -20 |   0.27   0.15  0.19  -0.11   0.17 |   0.25   0.16
+  H 101.0  45.8   -21 |   0.29   0.16  0.20  -0.13   0.20 |   0.27   0.19
+  H 102.0  45.4   -22 |   0.32   0.20  0.18  -0.13   0.20 |   0.30   0.18
+  H 103.0  45.0   -23 |   0.34   0.30  0.19  -0.14   0.22 |   0.31   0.20
+  H 104.0  44.5   -24 |   0.37   0.35  0.18  -0.13   0.26 |   0.34   0.24
+  H 105.0  44.1   -26 |   0.40   0.34  0.22  -0.12   0.28 |   0.36   0.25
+    108.0  42.5   -30 |   0.30   0.30  0.19  -0.05   0.28 |   0.26   0.24
+    110.0  41.3   -34 |   0.23   0.23  0.14  -0.05   0.21 |   0.19   0.17
+    112.0  39.8   -37 |   0.17   0.16  0.14  -0.04   0.15 |   0.14   0.12
+    114.0  38.2   -40 |   0.14   0.11  0.11  -0.04   0.12 |   0.11   0.09
+    116.0  36.5   -43 |   0.16   0.14  0.13  -0.03   0.14 |   0.12   0.10
+    118.0  34.5   -39 |   0.17   0.17  0.13  -0.01   0.17 |   0.13   0.13
+    120.0  33.6    -4 |   0.10   0.03  0.06  +0.05   0.06 |   0.10   0.06
+    122.0  33.9    10 |   0.10   0.04  0.06  +0.06   0.06 |   0.10   0.06

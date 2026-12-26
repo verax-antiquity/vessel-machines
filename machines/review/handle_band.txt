@@ -1,0 +1,35 @@
+How round is the wall between the handles, at handle height, against the wall just above and below?
+No tool that makes full turns against the vessel can reach the band at handle height, so if the body was turned or lapped in full turns the
+band had to be done another way. Uses the grids saved by handle_side.py (1 degree x 0.5 mm, chips kept out by medians).
+The centre is a straight line fitted through the slices outside the band, so the handles cannot pull it. In each row the mean of the
+wall is removed. band  = mean shape over the handle heights, wall only (3 mm clear of each handle and its fillet);
+rest = the same for windows of the same height and the SAME angles outside the band (median of the windows).
+Spread = 2nd to 98th percentile of the wall's radius round the vessel (um). side = radius in the first 12 degrees beside the handles minus the
+wall 60-90 degrees from them (um, + = proud).
+
+group        scan                   R mm band mm wall deg | spread band  rest  worst  ratio | side band  rest
+Manchester   MAN-2823                 42    11.5      282 |        1493   924   1001    1.6 |      -670  -541
+Petrie       UC15607-hi-30deg-pub     31     8.0      292 |         939  1251   1405    0.8 |      -472  -900
+Petrie       UC15607-lo-30deg         32     7.5      300 |         858  1335   1409    0.6 |      -478  -987
+Petrie       UC15607-lo-30deg-pub     32     7.0      301 |         860  1397   1459    0.6 |      -485  -993
+Petrie       UC15626-hi-pub           34    10.5      292 |        1654   878   1250    1.9 |      -532   -82
+Petrie       UC15626-lo-30deg         33     9.0      291 |        1655   804   1222    2.1 |      -522   -86
+Petrie       UC15626-lo-pub           35     9.5      292 |        1643  1076   1244    1.5 |      -535  -120
+Petrie       UC15655-lo               44    25.5      269 |        1232  1651   1781    0.7 |       497  -663
+Petrie       UC15658-lo               22    12.5      156 |        1909   259    624    7.4 |       439   -45
+Petrie       UC4354-hi-pub            29     6.0      287 |         643   403    485    1.6 |      -234    68
+Petrie       UC4354-lo                29     6.0      289 |         657   403    492    1.6 |      -214   -98
+Petrie       UC4354-lo-pub            29     5.5      289 |         647   410    496    1.6 |      -203  -139
+Petrie       UC4356-hi                49    16.5      269 |        2662  2171   2812    1.2 |     -1609 -1166
+Petrie       UC4356-hi-pub            49    23.0      292 |        2827  2094   2117    1.3 |     -1937 -1069
+Petrie       UC4356-lo-30deg-pub      49    22.5      286 |        2819  2013   2281    1.4 |     -1788 -1055
+Petrie       UC4978-lo                48    15.5      289 |         881  1110   1212    0.8 |       -68  -748
+Petrie       UC5607-lo                42    20.0      284 |        1009  1733   3087    0.6 |       254    35
+Petrie       UC6192-lo                28    13.5      272 |        1264   158    199    8.0 |      -311   -44
+Petrie       UC6226-lo                35     7.5      295 |         936  1215   1241    0.8 |      -577  -885
+UnchartedX   Vase                     37    15.5      269 |          93    49     57    1.9 |        15    -8
+UnchartedX   Vase-1                   50    18.0      250 |         661   121    150    5.4 |       235   -19
+UnchartedX   Vase-2                   53    14.0      264 |         375    85    114    4.4 |      -157   -21
+UnchartedX   Vase-3                   49    12.0      248 |         506    65     84    7.8 |       -47    -9
+UnchartedX   Vase-5                   46    11.5      286 |         258    71     86    3.6 |        93    15
+modern (MR)  MR-O1                    34    17.5      288 |         695   383    439    1.8 |      -153    82

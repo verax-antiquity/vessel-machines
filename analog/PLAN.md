@@ -4,8 +4,8 @@
 make the most precise vases (the "UnchartedX" set), however precise they are?
 We need no claim about who made them or when: the paper shows feasibility, not history.
 
-**Origin.** The user's disagreement with Mark Qvist (about 2023), whose analysis found geometric design in the
-vases and expressed doubt that even modern CNC could replicate them. The user's counter-point: analogue
+**Origin.** The author's disagreement with Mark Qvist (about 2023), whose analysis found geometric design in the
+vases and expressed doubt that even modern CNC could replicate them. The author's counter-point: analogue
 computers (Kelvin tide predictor, Michelson harmonic analyser) compute curves with no digital machine, and
 precision comes from mechanics, not from computation.
 
@@ -41,7 +41,7 @@ C. J. Evans, *Precision Engineering: An Evolutionary View* (1989); Whitworth thr
 Thomson (Kelvin) tide predictor (1872); Michelson & Stratton harmonic analyser (1898);
 Holtzapffel, *Turning and Mechanical Manipulation* (ornamental turning).
 
-## 3. The tunable-machine hypothesis (the user's idea)
+## 3. The tunable-machine hypothesis (the author's idea)
 
 One machine with a few related settings (swap a template, move a pivot, change a gear or crank) makes a family
 of designs. That would explain why no two vases match.
@@ -158,9 +158,9 @@ Details: docs/machines/DESIGNS.md, docs/machines/cams/FINDINGS.md, docs/machines
 **Cam summing (round discs turned half a turn by peg runs, pushes summed):**
 - Peg board P4, master = distance along the outline, separate radius and height stacks. PV001 whole outline with 24 discs: 19 µm rms. Handles: 10 more discs, 14 µm.
 - Tolerances: peg start ±0.05 mm, detent ±2°, disc offset ±10 µm → ~24 µm. Linen cord is too stretchy (~0.4 mm); bronze wire or rigid stacked slides work.
-- Fewer discs: tilted slides plus a sloped-fulcrum lever reach 12 discs / 14 µm. The user judged this an over-elaborate template; dropped.
-- Over-the-top discs, height = board (single pass, the user's preferred layout). 12 discs: Vase-5 12 µm, Vase-3 17, Vase-2 24 µm. Vase-1 needs 16 discs (38 µm). PV001 fails at its sideways lip (~0.5 mm). Vase-5 handles: 8 more discs, 24 µm.
-- Two-pass (radius as the board for the lip) fixes PV001's lip (6–10 µm) but was dropped by the user.
+- Fewer discs: tilted slides plus a sloped-fulcrum lever reach 12 discs / 14 µm. The author judged this an over-elaborate template; dropped.
+- Over-the-top discs, height = board (single pass, the author's preferred layout). 12 discs: Vase-5 12 µm, Vase-3 17, Vase-2 24 µm. Vase-1 needs 16 discs (38 µm). PV001 fails at its sideways lip (~0.5 mm). Vase-5 handles: 8 more discs, 24 µm.
+- Two-pass (radius as the board for the lip) fixes PV001's lip (6–10 µm) but was dropped by the author.
 - Programming: the fitted settings need a computer (or long trial and error). A no-maths rule (disc = change in radius between evenly spaced marks) needs 5–10× the discs: Vase-5 64 discs for 37 µm. Judged unintuitive.
 
 **Batten (bendy strip on pegs) = adjustable template.** Pegs go on points read straight off a full-size drawing, a few more where it bends; no calculation. Ideal-spline test (rms / max µm):

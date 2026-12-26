@@ -1,4 +1,4 @@
-"""Review fix: the batten WITHOUT the pantograph. Strip, pegs and corner blocks at full size; the follower
+"""The batten WITHOUT the pantograph. Strip, pegs and corner blocks at full size; the follower
 touches the strip and the tool copies it 1:1 on a slide (so the follower's play and stick-slip reach the jar
 undivided, and peg errors are not divided by 4).
 Strip: a 1:1 strip that may bend to radius Rmin needs t = 2 * strain * Rmin. Strain limits used:
@@ -21,7 +21,7 @@ ns['CubicSpline'] = jitter
 L = ['Batten at full size, no pantograph. rms/max um, blocks; strip thickness for the strain limits.']
 for Rmin in (15, 25, 40):
     L.append(f'Rmin {Rmin} mm: strip {2*0.008*Rmin:.2f} mm wood/cane or {2*0.003*Rmin:.2f} mm hammered copper')
-    for nm in ('Vase', 'Vase-1', 'Vase-2', 'Vase-3', 'Vase-5'):
+    for nm in ('Vase', 'Vase-1', 'Vase-2r', 'Vase-3r', 'Vase-5'):  # r = re-framed outline
         O = ns['load'](nm); row = []
         for e in (0.0, 0.02, 0.05):
             SD[0] = e; R = [ns['run'](O, Rmin)[:3] for _ in range(1 if e == 0 else 10)]; R = np.mean(R, 0)

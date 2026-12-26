@@ -7,7 +7,7 @@ Profile = radius averaged over angle at each height (the oval removed). Scripts 
 vessels, close to a generic spline. A cosine series (harmonic-synthesiser style) leaves 40-240 um.
 This holds for modern CNC-machined, modern handmade, Petrie and UnchartedX alike. So "arcs fit" says the
 profiles are smooth curves made of gently curving sections; it does not point to any one method.
-Vase-1 (ribs) needs its own model. Matches the user's own code of ~2023.
+Vase-1 (ribs) needs its own model. Matches the author's own code of ~2023.
 
 ## 2. Radius-bar settings: no steps found (`pivot_steps.py`, `step_test.py/.txt`)
 Arcs kept only if their radius agrees within 10% between 5-arc and 6-arc fits. Tested: radii, pivot

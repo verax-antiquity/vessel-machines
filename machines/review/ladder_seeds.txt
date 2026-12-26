@@ -1,0 +1,9 @@
+Roundness ladder (machines.py) repeated with 9 random seeds: median (range), um. The first version of paper 4 used seed 0 only, whose template error happened to be small.
+python ladder_seeds.py > ladder_seeds.txt
+machine                                                                 oval      out-of-round       profile
+M1 turntable on a wooden peg, 36 marks, hand-held template     364 (230-413)   1058 (925-1145)  157 (61-239)
+M2 + stone pivot in worn-in socket, 120 marks                  149 (100-181)     378 (347-453)   78 (29-119)
+M3 + 360-hole index plate, guided slide                           36 (29-49)     130 (115-150)    39 (15-60)
+M4 = M3 + rotary lap, 20 um grit                                  27 (26-39)        37 (33-46)    39 (15-60)
+M5 = M3 + 1:5 pantograph template + lap, 5 um grit                29 (24-38)        37 (31-45)      8 (4-12)
+M5 with a better pivot (10 um oval)                                 9 (6-18)        20 (15-27)      8 (4-12)

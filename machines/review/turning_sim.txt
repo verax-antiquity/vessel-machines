@@ -1,0 +1,24 @@
+Continuous turning instead of indexed vertical passes, with the same pivot, tool-reach and template errors as machines.py M1-M4.
+The jar turns steadily; a tool held by the same guide and template takes one full turn at each height (so each height is cut on a different turn).
+Errors within a turn: pivot wobble that repeats every turn (2 per turn), random sideways looseness, random tool reach. In indexed work the last two are
+redrawn at every stop. Here they drift smoothly round the turn; 'drift' is the angle over which they change (30, 90 deg), an assumption.
+'passes' = finishing turns at the same setting (each removes only what stands proud). Lap = the M4 lap, 20 um grit.
+Tool force, chatter and whether a tool could cut hard stone this way are NOT modelled. Median (range) over 9 runs, um.   python turning_sim.py > turning_sim.txt
+errors                                       passes drift  lap |             oval |     out-of-round |        profile
+wooden peg, hand template (M1 errors)             1    30   no |    371 (329-394) |    694 (652-725) |   178 (92-256)
+wooden peg, hand template (M1 errors)             1    90   no |    322 (303-345) |    340 (332-364) |  212 (139-281)
+wooden peg, hand template (M1 errors)            10    30   no |    313 (302-325) |    570 (562-596) |   164 (70-241)
+wooden peg, hand template (M1 errors)            10    90   no |    313 (308-323) |    381 (368-395) |   159 (85-251)
+stone pivot, template on guide (M2 errors)        1    30   no |    167 (157-180) |    284 (268-294) |    85 (39-126)
+stone pivot, template on guide (M2 errors)        1    90   no |    156 (151-165) |    164 (160-172) |    92 (54-132)
+stone pivot, template on guide (M2 errors)       10    30   no |    153 (148-158) |    244 (235-252) |    80 (31-120)
+stone pivot, template on guide (M2 errors)       10    90   no |    153 (149-158) |    177 (171-182) |    77 (36-123)
+round pivot, guided slide (M3 errors)             1    30   no |       45 (38-48) |      96 (92-101) |     41 (17-61)
+round pivot, guided slide (M3 errors)             1    90   no |       35 (32-38) |       38 (35-42) |     45 (23-64)
+round pivot, guided slide (M3 errors)            10    30   no |       33 (31-35) |       75 (74-79) |     39 (15-60)
+round pivot, guided slide (M3 errors)            10    90   no |       33 (32-35) |       44 (44-48) |     39 (16-61)
+wooden peg, hand template (M1 errors)            10    30  yes |    302 (296-312) |    309 (298-318) |   160 (70-250)
+stone pivot, template on guide (M2 errors)       10    30  yes |    152 (146-162) |    160 (150-169) |    78 (33-123)
+round pivot, guided slide (M3 errors)            10    30  yes |       32 (26-43) |       44 (35-50) |     39 (15-61)
+
+Indexed machines, same errors, no lap (paper 4 section 4): M1 oval 364, out-of-round 1058; M2 149, 378; M3 36, 130. With lap: M4 27, 37.

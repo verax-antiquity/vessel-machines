@@ -1,0 +1,25 @@
+Arc knobs: making new vases from one design, and mixing tops and bottoms.
+1 NUDGE ONE PIVOT of the P6b settings (pivot_sim.json) by 0.25-2 mm on the jar: how big is the step  is left at the joins?
+2 NUDGE IN GROUPS: moves that keep every join smooth by geometry. (a) all pivots sideways = fatter/thinner. (b) the group above a place where the wall is upright,
+  moved up = a straight band added. (c) the group above a join swung about that arc's own pivot = that arc made longer or shorter, the rest leans in or out.
+3 MIX: every outline is upright at its widest point. Cut there, any top meets any bottom with no corner once the top group is moved sideways to the same width.
+4 DO THE REAL VASES SHARE HALVES? Tops compared with tops, bottoms with bottoms, widest points lined up, same size.
+Join step in um, corner in degrees.   python families.py > families.txt (also families.png)
+1 ONE PIVOT NUDGED (sideways or up): the step at both its joins is simply as big as the nudge
+   0.25 mm: step 250-250 um
+   1.00 mm: step 1000-1000 um
+
+2 GROUP MOVES: largest step (um) and corner (deg) over all joins of all four vases
+   control, one pivot 1 mm out: 1000 um
+   all pivots sideways 8 mm     step 0.000 um, corner 0.0000 deg
+   all pivots sideways -8 mm    step 0.000 um, corner 0.0000 deg
+   straight band 20 mm          step 0.000 um, corner 0.0000 deg
+   top swung +10 deg            step 0.000 um, corner 0.0000 deg
+   top swung -10 deg            step 0.000 um, corner 0.0000 deg
+
+3 MIX: corner and step at the join, every top on every bottom (25), from the scans themselves
+   own pairs: corner median 1.24 deg, step 4 um | mixed pairs: corner median 1.12, worst 2.23 deg; step median 17, worst 71 um
+
+4 SHARED HALVES? rms mismatch, um, same size, widest points lined up, over the height both have
+   bottoms: PV001/Vase-1 3046, PV001/Vase-2 4682, PV001/Vase-3 5692, PV001/Vase-5 3952, Vase-1/Vase-2 5340, Vase-1/Vase-3 6277, Vase-1/Vase-5 1887, Vase-2/Vase-3 1149, Vase-2/Vase-5 18073, Vase-3/Vase-5 19322
+   tops: PV001/Vase-1 3998, PV001/Vase-2 5527, PV001/Vase-3 8390, PV001/Vase-5 1222, Vase-1/Vase-2 3816, Vase-1/Vase-3 6929, Vase-1/Vase-5 2075, Vase-2/Vase-3 2785, Vase-2/Vase-5 8249, Vase-3/Vase-5 11023

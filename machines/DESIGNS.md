@@ -4,7 +4,7 @@ Code: `machines.py` (results `machines.txt`), handle switching `../analog3d/hand
 error budgets `../analog/machine_error_sims.py`. Each machine is simulated on a real vessel's smoothed profile
 (PV001 "Vase" and Petrie UC5408A) and measured the way we measure the scans.
 
-**Common idea (the user's hypothesis):** the blank stands on a vertical pivot. It is worked vertically: a tool
+**Common idea (the author's hypothesis):** the blank stands on a vertical pivot. It is worked vertically: a tool
 on a guide that follows a profile template is run up and down, then the blank is turned to the next stop. No
 lathe drive, no gears, no programme. The handles are left standing by switching the guide at the stops where the
 tool would hit them.
@@ -15,10 +15,10 @@ tool would hit them.
 | Stops per turn | 36 marks | 120 marks | 360-hole index plate | 360 | 360 |
 | Tool guide | hand-held template | template on a guide | guided slide | guided slide | slide + 1:5 pantograph |
 | Finishing | none | none | none | rotary lap, 20 µm grit | lap, 5 µm grit |
-| **Oval (µm)** | 392 | 149 | 33 | **26** | 8-24 |
-| **Out-of-round (µm)** | 930 | 378 | 129 | **37** | 20-31 |
-| **Profile error (µm)** | 61 | 29 | 15 | **15** | 4 |
-| Fits | rough Petrie | **Petrie (oval 70-900, oor 90-530)** | between | **UnchartedX (oval 11-38, oor 10-40, profile ~16-20)** | better than scanners can check |
+| **Oval (µm)**, median of 9 runs | 364 | 149 | 36 | **27** | 9-29 |
+| **Out-of-round (µm)** | 1058 | 378 | 130 | **37** | 20-37 |
+| **Profile error (µm)** | 157 | 78 | 39 | 39 | 8 |
+| Fits | rough Petrie | **Petrie (oval 70-900, oor 90-530)** | between | **UnchartedX (oval 11-38, oor 10-40)**, not profile (~16-20) | better than scanners can check |
 
 ## Second ladder: how the shape is stored (drawings in `designs/`, P3 in `p3/`)
 The first ladder (M1-M5) is about **roundness**: pivot, stops, lap. This one is about **the outline**: how the
@@ -50,13 +50,13 @@ Columns run low to high: no expendables ranks higher, then less work for about t
 - **The oval that is left is the pivot's own wobble, copied into the work.** That's why even the best vessels keep
   a small clean oval: in the simulation the final oval equals the pivot's 2-per-turn wobble (30 µm in → 26 µm out;
   10 µm in → 8 µm out). This explains the UnchartedX ovals (median 14 µm) without needing anything else.
-- **The pantograph** (a template drawn large and copied at 1:5) takes the profile to 4 µm, below what the scans
+- **The pantograph** (a template drawn large and copied at 1:5) takes the profile to about 8 µm, below what the scans
   can measure. It isn't needed to match the data; M4 already does.
 
 ## M4b: the settable machine (radius bars instead of a template) — `settable.py`, `settable.txt`
 Same pivot, index plate, slide and lap as M4. The profile is drawn by 4-6 radius bars, one per arc; stops on the
 slide hand over from one bar to the next. A design is a list of about 12 settings (per arc: bar length, pivot peg
-position, hand-over height). Change the settings, get a new jar: the user's tunable machine.
+position, hand-over height). Change the settings, get a new jar: the author's tunable machine.
 
 Two ways to build it, very different tolerance:
 
@@ -80,10 +80,10 @@ Two ways to build it, very different tolerance:
 - **If both modes share the body template, the switch leaves no trace** (UnchartedX dip 4 µm).
 - **A slightly flatter handle-mode template, worked with a broad tool, reproduces the Petrie handle dips**
   (cut in ±42°, base to handle, about 185 µm, oval across the handles, all 8 "across" jars). The dips may
-  equally be a finishing effect, as the user suggests; either way, they don't affect the main shape.
+  equally be a finishing effect, as the author suggests; either way, they don't affect the main shape.
 
 ## Petrie jars
-M2 matches their oval and out-of-round. Their profiles are fairer than M2 gives (3-47 µm vs 29), which fits hand
+M2 matches their oval and out-of-round. Their profiles are fairer than M2 gives (3-47 µm vs 78, median of 9 runs), which fits hand
 finishing afterwards that smooths the profile but not the roundness. Sand finishing would also round the edges
 (see `../analog/tumble_budget.txt`).
 

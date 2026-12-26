@@ -1,0 +1,27 @@
+What does tumbling in sand do to the simulated jars? (author's idea: a sand drum turned by the river)
+Free abrasion wears each spot in proportion to its curvature, so it acts as a blur along the wall of width w = sqrt(2 beta t)
+(same model as ../analog/tumble_budget.py; the edges of the Vase scan allow w of about 0.54-0.62 mm).
+Machines M1-M4 as in machines.py, but 2880 points round so that single tool passes are resolved.
+marks = p-p of what is left after removing everything slower than 30 waves a turn. All in um, median over heights.
+
+mean of 3 runs; w = how far the sand blurs the wall (0.6 mm = as much as the scanned edges allow)
+
+M1 peg, 36 notches            w=0     w=0.3   w=0.6   w=1.2   w=2.5   w=5.0 
+  oval                           401     401     401     401     398     388
+  out-of-round                  1050    1033    1015     980     871     669
+  tool marks                     200     173     140      81      12     0.0
+
+M2 stone pivot, 120           w=0     w=0.3   w=0.6   w=1.2   w=2.5   w=5.0 
+  oval                           167     167     167     167     166     162
+  out-of-round                   439     424     406     380     314     231
+  tool marks                     135     118      98      60     9.4     0.0
+
+M3 360 holes, stone frame     w=0     w=0.3   w=0.6   w=1.2   w=2.5   w=5.0 
+  oval                            39      39      39      39      39      38
+  out-of-round                   141     133     124     103      78      59
+  tool marks                      66      57      45      23     2.8     0.0
+
+M4 = M3 + lap                 w=0     w=0.3   w=0.6   w=1.2   w=2.5   w=5.0 
+  oval                            27      27      27      27      26      26
+  out-of-round                    35      34      34      33      32      30
+  tool marks                     6.7     4.7     3.0     1.3     0.1     0.0

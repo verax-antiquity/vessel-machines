@@ -1,0 +1,39 @@
+Outline and roundness together, with drifting (correlated) errors: one simulated whole jar body, no handles.
+Outline: the corrected strip of strip_corrected.py (4:1 board; pegs, blocks and drawn line each +-0.1 mm on the board).
+Roundness: the M4 errors of ../machines.py (index 0.1 deg, reach 20 um, pivot play 50 um, pivot oval 30 um, lap 20 um grit).
+drift 0  = errors independent at every one of the 360 stops. drift 30 / 120 = they wander smoothly over about that many degrees (same sd).
+wear     = the tool also shortens steadily during the job by this much, um (from the first stop to the last, so it leaves a step at the join).
+Each slice is on its own row; reach and wear act on radius. Outline error is square to the wall, against the scan, after one sideways re-set of the tool (same at all heights).
+Errors act on radius the same way at every height, so roundness hardly depends on the vase.
+Medians of 9 runs, um.   python whole_jar.py > whole_jar.txt
+oval / out-of-round / outline rms / outline worst
+exact outline, independent errors
+  Vase       33 /  40 /   2 /   6
+  Vase-1     33 /  40 /   3 /   8
+  Vase-2r    33 /  40 /   2 /   8
+  Vase-3r    33 /  40 /   3 /   9
+  Vase-5     33 /  40 /   2 /   5
+strip outline, independent errors
+  Vase       33 /  40 /  32 /  85
+  Vase-1     33 /  40 /  39 /  98
+  Vase-2r    33 /  40 /  33 /  83
+  Vase-3r    33 /  40 /  37 /  94
+  Vase-5     33 /  40 /  39 /  92
+strip outline, drift 30 deg
+  Vase       27 /  36 /  33 /  81
+  Vase-1     27 /  36 /  39 /  97
+  Vase-2r    27 /  36 /  33 /  82
+  Vase-3r    27 /  36 /  37 /  95
+  Vase-5     27 /  36 /  39 /  90
+strip outline, drift 120 deg
+  Vase       27 /  36 /  33 /  81
+  Vase-1     27 /  36 /  39 /  97
+  Vase-2r    27 /  36 /  33 /  82
+  Vase-3r    27 /  36 /  37 /  95
+  Vase-5     27 /  36 /  39 /  90
+strip outline, drift 30, wear 50
+  Vase       27 /  36 /  33 /  81
+  Vase-1     27 /  36 /  39 /  97
+  Vase-2r    27 /  36 /  33 /  82
+  Vase-3r    27 /  36 /  37 /  95
+  Vase-5     27 /  36 /  39 /  89

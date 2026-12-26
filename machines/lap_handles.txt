@@ -1,0 +1,18 @@
+Can the lap work on a jar with handles? machines.py turns the jar full circles under a 120-degree lap, which would grind off
+two lugs at 0 and 180 degrees. Here a bow rocks the jar so the block only covers the wall between the lugs, then the jar is turned
+half round and the other side is done against the same stop. Start: M3 surface ('Vase' outline). Same lap model as machines.lap
+except that the block is fed in steadily to a hard stop FEED below the
+first high spot, the same stop for both sides (machines.lap feeds in for ever; with full turns that gives the paper's 37). Values in um, mean (min-max) of 6 runs,
+median over heights, measured only on the wall away from the lugs (a wall right beside a lug is left as M3 cut it).
+
+case                                                        oval      out-of-round
+paper lap (machines.lap), no lugs                     32 (21-40)        41 (28-51)
+no lap (M3), whole wall                               36 (29-49)     134 (118-150)
+full turns, 120 deg block (paper; no lugs)            30 (30-30)        31 (30-31)
+no lap (M3), wall between lugs                        33 (26-44)     126 (120-136)
+rocked between lugs, 120 deg block                    28 (28-28)        25 (24-26)
+rocked between lugs, 90 deg block                     22 (22-23)        41 (36-49)
+rocked between lugs, 60 deg block                     17 (16-18)        63 (51-74)
+  wide lugs (30 deg each side), 90 deg block          25 (24-25)        22 (19-27)
+  second side stopped 20 um off, 90 deg block         23 (22-23)        46 (41-50)
+  second side stopped 50 um off, 90 deg block         23 (22-24)        57 (49-61)

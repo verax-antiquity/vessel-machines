@@ -1,6 +1,6 @@
 """A ladder of simple machines, simulated in 3D and measured like the scans.
 Every machine: the blank turns on a vertical pivot to a number of stops; at each stop a tool on a guide that
-follows a profile template is run up and down (vertical working, the user's hypothesis). Options added step
+follows a profile template is run up and down (vertical working, the author's hypothesis). Options added step
 by step. The intended shape is the real smoothed profile of a scanned vessel.
 
 Error sources (all things an ancient workshop would have):

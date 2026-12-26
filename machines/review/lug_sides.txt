@@ -1,0 +1,49 @@
+taper = opening angle of the two sides (deg, + widens outwards), (IQR over slices); radial = wedge a block swinging round the axis would leave; w, h = width and height mm
+Reliable only where the IQR is narrow: PV001 (Vase), Vase-1, Vase-3. Vase-2 slices miss the handle sides; most Petrie handles are too small or too open for this.
+MAN-2436               -
+MAN-2823               taper   +53 (+23..+68) radial  29 w 23 h 8 | taper   +44 (+20..+54) radial  29 w 23 h 6
+MAN-3083               -
+MAN-4523               taper  -161 (-170..-160) radial  14 w 30 h 3
+MR-A1                  taper    +9 (-9..+23) radial  19 w 21 h 10
+MR-E9                  taper    +2 (-5..+9) radial  17 w 12 h 13 | taper    -2 (-20..+14) radial  17 w 13 h 15
+MR-O1                  taper   +49 (+16..+86) radial  19 w 14 h 8 | taper   +69 (+20..+97) radial  19 w 13 h 8
+MR-O2                  taper   +31 (+17..+55) radial  40 w 46 h 9 | taper   +22 (+5..+53) radial  42 w 48 h 9
+MR-O3                  taper   -19 (-45..+27) radial  22 w 35 h 68 | taper   -48 (-54..-41) radial  37 w 57 h 52
+MR-R1                  taper   +16 (-22..+64) radial  14 w 15 h 10 | taper   +21 (-22..+38) radial  15 w 16 h 10
+MR-R2                  taper   -26 (-33..-23) radial  15 w 15 h 9 | taper   -22 (-35..-12) radial  14 w 14 h 9
+MR-R3                  taper   -20 (-56..+6) radial   9 w 12 h 9 | taper  -117 (-138..-75) radial   9 w 11 h 11
+MR-R4                  taper  -169 (-171..-164) radial  23 w 29 h 5
+MR-R5                  taper    -5 (-11..+49) radial  12 w 13 h 8 | taper    -4 (-20..+16) radial  12 w 12 h 8
+MR-R6                  taper    -6 (-19..+48) radial  11 w 11 h 8 | taper   -17 (-22..+27) radial  12 w 12 h 8
+UC15585-lo-30deg       taper  -113 (-114..-111) radial  28 w 30 h 24 | taper   -23 (-25..-21) radial  16 w 21 h 6
+UC15585-lo-pub         taper   -21 (-23..-2) radial  17 w 21 h 14 | taper    -2 (-8..-0) radial  17 w 22 h 13
+UC15607-hi-30deg-pub   taper   +16 (+16..+39) radial  15 w 9 h 7 | taper   +72 (+59..+79) radial  15 w 9 h 6
+UC15607-lo-30deg-pub   taper   +21 (+11..+37) radial  14 w 8 h 6 | taper   +16 (+15..+19) radial  14 w 8 h 7
+UC15607-lo-30deg       taper   +16 (+15..+16) radial  15 w 8 h 7 | taper   +22 (+11..+38) radial  14 w 8 h 6
+UC15626-hi-pub         taper   +15 (-28..+43) radial  19 w 13 h 5 | taper   +12 (-9..+41) radial  17 w 11 h 5
+UC15626-lo-30deg       taper   +38 (-3..+57) radial  18 w 12 h 5 | taper   +35 (+14..+48) radial  17 w 11 h 5
+UC15626-lo-pub         taper    +3 (-22..+24) radial  19 w 13 h 5 | taper   +13 (-10..+41) radial  17 w 11 h 5
+UC15629-hi             taper   -45 (-54..+1) radial  14 w 7 h 4
+UC15655-lo             taper   +57 (-4..+71) radial   8 w 7 h 11 | taper   +25 (-58..+70) radial   8 w 7 h 10
+UC15658-lo             taper   +47 (+8..+61) radial  12 w 5 h 8 | taper   -45 (-124..+78) radial  10 w 4 h 8
+UC15682                -
+UC4354-hi-pub          -
+UC4354-lo-pub          -
+UC4354-lo              -
+UC4356-hi-pub          taper   +15 (-5..+74) radial  22 w 20 h 9 | taper   +50 (-2..+102) radial  19 w 17 h 9
+UC4356-hi              taper   +58 (+34..+67) radial  24 w 22 h 10 | taper   +16 (+11..+32) radial  21 w 19 h 10
+UC4356-lo-30deg-pub    taper   +46 (+7..+90) radial  21 w 19 h 9 | taper   +20 (-1..+78) radial  21 w 20 h 9
+UC4649-lo              taper  -126 (-133..-100) radial  17 w 10 h 4
+UC4978-lo              taper   -19 (-20..+3) radial  16 w 14 h 10 | taper    -7 (-9..+58) radial  16 w 14 h 9
+UC5408A-hi-pub         taper   +65 (+49..+71) radial  13 w 6 h 5
+UC5408A-lo-pub         -
+UC5408A-lo             -
+UC5607-lo              taper   +17 (-26..+45) radial   8 w 6 h 7 | taper   +41 (-2..+71) radial   9 w 7 h 10
+UC6192-lo              taper   -33 (-66..+35) radial   9 w 5 h 6 | taper   -66 (-70..-44) radial  10 w 5 h 7
+UC6226-lo              taper   +98 (+1..+109) radial  12 w 8 h 7 | taper   +85 (+61..+104) radial  21 w 14 h 6
+Vase-1                 taper    +3 (-1..+5) radial  25 w 24 h 13 | taper   -11 (-14..-2) radial  23 w 23 h 13
+Vase-2                 taper  -110 (-128..-93) radial  37 w 36 h 10 | taper  -111 (-126..-107) radial  35 w 35 h 10
+Vase-3                 taper    +3 (+1..+64) radial  35 w 30 h 11 | taper    -3 (-6..+1) radial  35 w 30 h 11
+Vase-5                 taper   -11 (-23..+76) radial  21 w 18 h 6 | taper    +2 (-15..+48) radial  20 w 18 h 7
+Vase                   taper    +1 (+1..+10) radial  27 w 20 h 9 | taper    +1 (+1..+10) radial  27 w 21 h 9
+vase-5-WM              taper   -22 (-26..+104) radial  21 w 18 h 6 | taper  +119 (-5..+146) radial  20 w 17 h 7
